@@ -1,0 +1,114 @@
+[
+ {
+  "id": "topic-1",
+  "num": 1,
+  "short": "Circuits",
+  "title": "Electric circuits",
+  "pages": "p. 112",
+  "html": "<p><img src=\"img/p112_circuitos.jpg\" alt=\"Page 112: electric circuits\" /></p>\n<p><img src=\"img/diag01_circuit.svg\" alt=\"Example diagram: a closed circuit (battery, switch, lamp, wires)\" /></p>\n<ul>\n<li>A circuit is a <strong>closed path</strong> of wires and components that current flows through.</li>\n<li>It needs a <strong>generator</strong> (battery), <strong>conductors</strong>, and at least one <strong>load</strong>. Control and protection elements are optional.</li>\n<li>Atoms: protons (+), electrons (−). 1 coulomb = 6.24 · 10¹⁸ electrons.</li>\n<li>Open circuit = current cannot flow. Closed circuit = current flows.</li>\n</ul>"
+ },
+ {
+  "id": "topic-2",
+  "num": 2,
+  "short": "Generators",
+  "title": "Electric generators",
+  "pages": "p. 113",
+  "html": "<p><img src=\"img/p113_generadores.jpg\" alt=\"Page 113: generators, AC and DC\" /></p>\n<p><img src=\"img/diag02_generators.svg\" alt=\"Example diagram: DC vs AC, and the symbols of battery and alternator\" /></p>\n<ul>\n<li><strong>Batteries</strong>: chemical energy → electricity. Direct current (DC), constant value.</li>\n<li><strong>Alternators</strong>: produce <strong>alternating current (AC)</strong>. The mains in homes is AC.</li>\n<li><strong>Power supply</strong> (fuente de alimentación): converts AC → DC, e.g. inside a PC.</li>\n<li><strong>Voltage</strong> = energy given per unit of charge. The volt is named after Volta.</li>\n</ul>"
+ },
+ {
+  "id": "topic-3",
+  "num": 3,
+  "short": "Conductors",
+  "title": "Conductors, insulators, current",
+  "pages": "p. 114",
+  "html": "<p><img src=\"img/p114_conductores.jpg\" alt=\"Page 114: conductors and insulators\" /></p>\n<p><img src=\"img/diag03_conductors.svg\" alt=\"Example diagram: copper lets current flow, plastic does not\" /></p>\n<ul>\n<li><strong>Conductors</strong> (metals): low resistance. <strong>Insulators</strong> (paper, plastic, glass, ceramic): high resistance. <strong>Semiconductors</strong> (silicon, germanium): depends on conditions; used in diodes and transistors.</li>\n<li><strong>Electric current</strong> = charge per unit time: I = Q / t. Unit: ampere (A), named after Ampère. Measured with an ammeter (galvanometer in the book).</li>\n</ul>"
+ },
+ {
+  "id": "topic-4",
+  "num": 4,
+  "short": "Loads",
+  "title": "Loads",
+  "pages": "pp. 115–116",
+  "html": "<p><img src=\"img/p115_bombillas.jpg\" alt=\"Page 115: types of light bulbs\" /></p>\n<p><img src=\"img/diag04_loads.svg\" alt=\"Example diagram: common loads and their symbols\" /></p>\n<ul>\n<li><strong>Light bulbs</strong>:\n<ul>\n<li>Incandescent and halogen: poor efficiency, short life. Sales banned in the EU (from 2018).</li>\n<li>Fluorescent tube and compact fluorescent (CFL): 50–80 % less energy. Contain mercury, so they must be recycled.</li>\n<li><strong>LED</strong>: about 90 % less energy than incandescent, up to 25,000 hours.</li>\n</ul></li>\n<li><strong>Heat-emitting elements</strong>: Joule effect (electricity → heat). Heat moves by <strong>conduction</strong> (iron), <strong>convection</strong> (hair dryer), <strong>radiation</strong> (infrared heater).</li>\n<li><strong>Motors</strong>: electricity → movement (DC motors; washing-machine pumps and blenders). <strong>Electromagnetic relay</strong>: uses a coil and a magnet to switch another circuit.</li>\n<li><strong>Other loads</strong>: speakers and buzzers (sound), bells.</li>\n</ul>"
+ },
+ {
+  "id": "topic-5",
+  "num": 5,
+  "short": "Controls",
+  "title": "Control and protection elements",
+  "pages": "p. 117",
+  "html": "<p><img src=\"img/p117_interruptores.jpg\" alt=\"Page 117: switches, push buttons, multiway switches\" /></p>\n<p><img src=\"img/diag05_control.svg\" alt=\"Example diagram: switch, N.O. and N.C. push buttons, multiway switch\" /></p>\n<ul>\n<li><strong>Switch</strong>: opens or closes the circuit and stays in that position.</li>\n<li><strong>Push button</strong>: works only while pressed.\n<ul>\n<li><strong>N.O.</strong> (normally open): circuit open when not pressed; closes when pressed (doorbell).</li>\n<li><strong>N.C.</strong> (normally closed): circuit closed when not pressed; opens when pressed.</li>\n</ul></li>\n<li><strong>Multiway switch</strong> (conmutador): changes which of two circuits is closed. Used for corridor lights switched from two places.</li>\n<li><strong>Fuse / circuit breaker</strong> (fusible / interruptor automático): cuts the circuit if current is too high.</li>\n</ul>"
+ },
+ {
+  "id": "topic-6",
+  "num": 6,
+  "short": "Symbols",
+  "title": "Electronic symbols",
+  "pages": "p. 118",
+  "html": "<p><img src=\"img/p118_simbolos.jpg\" alt=\"Page 118: electronic symbols table\" /></p>\n<p><img src=\"img/diag06_symbols.svg\" alt=\"Example diagram: the symbols to memorise\" /></p>\n<p>Learn these symbols from the table: battery, rechargeable battery, alternator, wire, resistor, light bulb, buzzer, motor, switch, N.O. button, N.C. button, multiway switch, fuse. The book asks you to draw a battery + N.O. button + buzzer circuit and a circuit with a lamp, buzzer and motor controlled by one button.</p>"
+ },
+ {
+  "id": "topic-7",
+  "num": 7,
+  "short": "Ohm's law",
+  "title": "Electrical resistance and Ohm's law",
+  "pages": "p. 119",
+  "html": "<p><img src=\"img/p119_resistencia.jpg\" alt=\"Page 119: electrical resistance and Ohm&#39;s law\" /></p>\n<p><img src=\"img/diag07_ohm.svg\" alt=\"Example diagram: Ohm&#39;s law triangle with examples\" /></p>\n<ul>\n<li>Resistance = opposition to current. Unit: <strong>ohm (Ω)</strong>.</li>\n<li><strong>Ohm's law</strong>: I is proportional to V and inversely proportional to R. Formula <strong>I = V / R</strong>.</li>\n<li>Use the triangle <strong>V | I · R | R = V / I</strong> (cover the quantity you need).</li>\n<li>Worked examples from the book:\n<ul>\n<li>5 V across 100 Ω → I = 0.05 A = 50 mA.</li>\n<li>1.5 A through 3 Ω → V = 4.5 V.</li>\n<li>0.25 A from a 9 V battery → R = 36 Ω.</li>\n</ul></li>\n</ul>"
+ },
+ {
+  "id": "topic-8",
+  "num": 8,
+  "short": "Series",
+  "title": "Series circuits",
+  "pages": "pp. 120–121",
+  "html": "<p><img src=\"img/p120_serie.jpg\" alt=\"Page 120: series circuits\" /></p>\n<p><img src=\"img/diag08_series.svg\" alt=\"Example diagram: series circuit with 10 V, 3 Ω and 7 Ω\" /></p>\n<ul>\n<li>Resistors one after another, on a single path.</li>\n<li><strong>Rt = R1 + R2 + …</strong></li>\n<li><strong>Same current</strong> in every element: I = I1 = I2 = …</li>\n<li><strong>Voltage is shared</strong>: V_battery = V1 + V2 + …</li>\n<li>Book example: 10 V battery, 3 Ω and 7 Ω → Rt = 10 Ω, I = 1 A, V1 = 3 V, V2 = 7 V (3 + 7 = 10 V ✓).</li>\n<li><strong>If one element breaks, all stop.</strong> (Old Christmas-light problem.)</li>\n</ul>"
+ },
+ {
+  "id": "topic-9",
+  "num": 9,
+  "short": "Parallel",
+  "title": "Parallel circuits",
+  "pages": "pp. 122–123",
+  "html": "<p><img src=\"img/p122_paralelo.jpg\" alt=\"Page 122: parallel circuits\" /></p>\n<p><img src=\"img/diag09_parallel.svg\" alt=\"Example diagram: parallel circuit with 12 V, 3 Ω and 6 Ω\" /></p>\n<ul>\n<li>Elements are connected between the same two points, so there are several paths.</li>\n<li><strong>1/Rt = 1/R1 + 1/R2 + …</strong> For two resistors: <strong>Rt = R1·R2 / (R1+R2)</strong>.</li>\n<li><strong>Same voltage</strong> across each branch (equal to the battery voltage).</li>\n<li><strong>Total current</strong> splits: I_total = I1 + I2 + …, with I = V/R in each branch.</li>\n<li>Book example: 12 V battery, 3 Ω ∥ 6 Ω → Rt = 2 Ω, I_total = 6 A, I1 = 4 A, I2 = 2 A.</li>\n<li>Book example: 6 Ω, 4 Ω, 12 Ω in parallel → 1/Rt = 1/6 + 1/4 + 1/12 = 6/12 → Rt = 2 Ω.</li>\n<li><strong>If one branch breaks, the others keep working.</strong> This is how house wiring works.</li>\n<li><strong>Key check:</strong> the total resistance in parallel is always smaller than the smallest resistor.</li>\n</ul>"
+ },
+ {
+  "id": "topic-10",
+  "num": 10,
+  "short": "Protoboard",
+  "title": "Tinkercad and the protoboard",
+  "pages": "pp. 124–126",
+  "html": "<p><img src=\"img/p124_protoboard.jpg\" alt=\"Page 124: the protoboard, series and parallel assembly\" /></p>\n<p><img src=\"img/diag10_protoboard.svg\" alt=\"Example diagram: how the holes of a protoboard are connected\" /></p>\n<ul>\n<li><strong>Protoboard</strong> (placa de prototipos / breadboard): holes joined in columns. The long rows on the sides are power rails.</li>\n<li><strong>Tinkercad</strong> (free online app, tinkercad.com): simulate circuits. Use the <strong>multimeter</strong> to read V and I. Press <strong>Simulate</strong> to run it.</li>\n<li>Exercises: build a series and a parallel circuit with a 9 V battery; compare the measured values with your calculations.</li>\n<li>Resistor colour code: not in the photos, but useful. Black 0, Brown 1, Red 2, Orange 3, Yellow 4, Green 5, Blue 6, Violet 7, Grey 8, White 9.</li>\n</ul>"
+ },
+ {
+  "id": "topic-11",
+  "num": 11,
+  "short": "Energy sources",
+  "title": "Energy sources",
+  "pages": "pp. 127–129",
+  "html": "<p><img src=\"img/p127_energias.jpg\" alt=\"Page 127: energy sources and wind farms\" /></p>\n<p><img src=\"img/diag11_energy_sources.svg\" alt=\"Example diagram: renewable vs non-renewable energy sources\" /></p>\n<ul>\n<li><strong>Primary sources</strong> are found in nature: sun, wind, water, coal, oil, gas, uranium, biomass.</li>\n<li><strong>Secondary sources</strong> are transformed from primary ones: electricity, petrol.</li>\n<li><strong>Renewable</strong>: regenerate faster than we use them (sun, wind, water, biomass, geothermal).</li>\n<li><strong>Non-renewable</strong>: finite (coal, oil, natural gas, uranium).</li>\n<li>Key sources:\n<ul>\n<li><strong>Solar</strong>: photovoltaic panels (sun → electricity) and solar thermal (sun → heat).</li>\n<li><strong>Wind</strong>: wind farms (parques eólicos) on coasts or plains.</li>\n<li><strong>Hydroelectric</strong> (dam, turbine). <strong>Tidal</strong> and <strong>wave</strong> power.</li>\n<li><strong>Geothermal</strong>: internal heat of the Earth.</li>\n<li><strong>Biomass</strong>: burning organic matter or biodiesel.</li>\n<li><strong>Thermal</strong> (coal, gas, biomass) and <strong>nuclear</strong>: heat makes steam to turn the turbine.</li>\n<li><strong>Nuclear fission</strong>: a neutron splits a uranium-235 nucleus, releasing energy and more neutrons (chain reaction).</li>\n</ul></li>\n</ul>"
+ },
+ {
+  "id": "topic-12",
+  "num": 12,
+  "short": "Transport",
+  "title": "Generation and transport",
+  "pages": "pp. 130–131",
+  "html": "<p><img src=\"img/p130_centrales.jpg\" alt=\"Page 130: alternator and nuclear power station\" /></p>\n<p><img src=\"img/diag12_transmission.svg\" alt=\"Example diagram: from the power station to the home\" /></p>\n<ul>\n<li><strong>Alternator</strong> = electromagnetic induction: a rotor (magnets) turns inside stator coils and induces AC.</li>\n<li><strong>Power station</strong>: energy source → heat/water/wind → turbine → alternator → electricity.</li>\n<li><strong>Transport</strong>:\n<ol type=\"1\">\n<li>Generated at 5–25 kV (medium voltage).</li>\n<li>A <strong>step-up transformer</strong> raises it to 220–400 kV (high voltage). Reason: <strong>less energy is lost as heat</strong> (Joule effect), because for the same power, a higher voltage means a lower current.</li>\n<li>Transmission lines carry it long distances.</li>\n<li>A <strong>substation</strong> (subestación) lowers the voltage again. Distribution lines run at about 12 kV.</li>\n<li>Final step-down: <strong>690 V</strong> for industry, <strong>230 V</strong> for homes.</li>\n</ol></li>\n</ul>"
+ },
+ {
+  "id": "topic-13",
+  "num": 13,
+  "short": "Efficiency",
+  "title": "Energy efficiency and labels",
+  "pages": "pp. 132–133",
+  "html": "<p><img src=\"img/p132_eficiencia.jpg\" alt=\"Page 132: energy efficiency\" /></p>\n<p><img src=\"img/diag13_efficiency.svg\" alt=\"Example diagram: efficiency and the energy label\" /></p>\n<ul>\n<li><strong>Efficiency</strong> = useful energy / energy supplied. The more useful energy, the more efficient.</li>\n<li><strong>EU energy label</strong> (etiqueta energética): classes <strong>A (efficient) to G (inefficient)</strong>, annual electricity consumption in kWh, and other data (noise, water use, etc.).</li>\n<li>Activity p. 133: compare the old and new fridge; convert TV size inches ↔︎ cm; pictograms.</li>\n</ul>"
+ },
+ {
+  "id": "topic-14",
+  "num": 14,
+  "short": "Everyday & savings",
+  "title": "Electricity in everyday life and the energy-saving project",
+  "pages": "pp. 110–111",
+  "html": "<p><img src=\"img/p110_electricidad.jpg\" alt=\"Page 110: electricity in everyday life\" /></p>\n<p><img src=\"img/diag14_hub.svg\" alt=\"Example diagram: electricity converted into light, heat, movement and sound\" /></p>\n<ul>\n<li>Electricity is easy to generate, convert and transport, but hard to store in large amounts.</li>\n<li>Project (p. 111): calculate how much money a LED bulb saves compared with an old bulb (watts, hours, days, price of kWh), then write a letter with recommendations to the school head.</li>\n</ul>\n<hr />"
+ }
+]

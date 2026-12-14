@@ -1,0 +1,489 @@
+{
+ "groups": {
+  "ws1": "Worksheet 1 · Voltage, charge & current",
+  "ws2": "Worksheet 2 · Ohm & series circuits",
+  "ws3": "Worksheet 3 · Parallel circuits",
+  "tb": "Textbook · Unit 5"
+ },
+ "exercises": [
+  {
+   "id": "a1",
+   "group": "ws1",
+   "label": "Voltage 1",
+   "q": "A charge of Q = 2 C moves through a potential difference and gains W = 30 J of energy. What is the voltage V?",
+   "steps": [
+    "Formula: V = W / Q (1 V = 1 J per 1 C).",
+    "V = 30 J / 2 C = 15 V."
+   ],
+   "answer": "V = 15 V"
+  },
+  {
+   "id": "a2",
+   "group": "ws1",
+   "label": "Voltage 2",
+   "q": "A potential difference of V = 12 V moves Q = 3 C of charge. How much energy W is transferred?",
+   "steps": [
+    "Formula: W = V × Q.",
+    "W = 12 V × 3 C = 36 J."
+   ],
+   "answer": "W = 36 J"
+  },
+  {
+   "id": "a3",
+   "group": "ws1",
+   "label": "Voltage 3",
+   "q": "A light bulb uses W = 60 J with a V = 20 V battery. How much charge Q flows through the bulb?",
+   "steps": [
+    "Formula: Q = W / V.",
+    "Q = 60 J / 20 V = 3 C."
+   ],
+   "answer": "Q = 3 C"
+  },
+  {
+   "id": "a4",
+   "group": "ws1",
+   "label": "Current 1",
+   "q": "A charge of 10 C passes through a conductor in 2 s. What is the current?",
+   "steps": [
+    "Formula: I = Q / t.",
+    "I = 10 C / 2 s = 5 A."
+   ],
+   "answer": "I = 5 A"
+  },
+  {
+   "id": "a5",
+   "group": "ws1",
+   "label": "Current 2",
+   "q": "A current of 5 A flows through a wire for 4 s. How much charge passes?",
+   "steps": [
+    "Formula: Q = I × t.",
+    "Q = 5 A × 4 s = 20 C."
+   ],
+   "answer": "Q = 20 C"
+  },
+  {
+   "id": "a6",
+   "group": "ws1",
+   "label": "Current 3",
+   "q": "15 C flows through a conductor and the current is 3 A. How long does the charge take to flow?",
+   "steps": [
+    "Formula: t = Q / I.",
+    "t = 15 C / 3 A = 5 s."
+   ],
+   "answer": "t = 5 s"
+  },
+  {
+   "id": "a7",
+   "group": "ws1",
+   "label": "Current 4",
+   "q": "A current of 8 A flows for 6 s. How much charge passes?",
+   "steps": [
+    "Formula: Q = I × t.",
+    "Q = 8 A × 6 s = 48 C."
+   ],
+   "answer": "Q = 48 C"
+  },
+  {
+   "id": "a8",
+   "group": "ws1",
+   "label": "Current 5",
+   "q": "A charge of 24 C flows through a conductor in 4 s. What is the current?",
+   "steps": [
+    "Formula: I = Q / t.",
+    "I = 24 C / 4 s = 6 A."
+   ],
+   "answer": "I = 6 A"
+  },
+  {
+   "id": "a9",
+   "group": "ws1",
+   "label": "Current 6",
+   "q": "A charge of 40 C flows through a wire with a current of 10 A. How long does it take?",
+   "steps": [
+    "Formula: t = Q / I.",
+    "t = 40 C / 10 A = 4 s."
+   ],
+   "answer": "t = 4 s"
+  },
+  {
+   "id": "a10",
+   "group": "ws1",
+   "label": "Ohm 1",
+   "q": "A circuit has a resistance of 8 Ω and a current of 2 A. What is the voltage?",
+   "steps": [
+    "Formula: V = I × R.",
+    "V = 2 A × 8 Ω = 16 V."
+   ],
+   "answer": "V = 16 V"
+  },
+  {
+   "id": "a11",
+   "group": "ws1",
+   "label": "Ohm 2",
+   "q": "The voltage across a circuit is 24 V and the resistance is 12 Ω. What is the current?",
+   "steps": [
+    "Formula: I = V / R.",
+    "I = 24 V / 12 Ω = 2 A."
+   ],
+   "answer": "I = 2 A"
+  },
+  {
+   "id": "a12",
+   "group": "ws1",
+   "label": "Ohm 3",
+   "q": "A circuit experiences a current of 5 A when a voltage of 40 V is applied. What is the resistance?",
+   "steps": [
+    "Formula: R = V / I.",
+    "R = 40 V / 5 A = 8 Ω."
+   ],
+   "answer": "R = 8 Ω"
+  },
+  {
+   "id": "b1",
+   "group": "ws2",
+   "label": "Problem 4",
+   "q": "A circuit has R = 10 Ω and V = 50 V. Find the current. Then calculate the voltage if the resistance drops to 5 Ω but the current stays the same.",
+   "steps": [
+    "Part 1: I = V / R = 50 V / 10 Ω = 5 A.",
+    "Part 2: the current stays 5 A. V = I × R = 5 A × 5 Ω = 25 V.",
+    "Lesson: lower resistance means lower voltage when the current is fixed."
+   ],
+   "answer": "I = 5 A; V = 25 V"
+  },
+  {
+   "id": "b2",
+   "group": "ws2",
+   "label": "Problem 5",
+   "q": "A household appliance runs on 120 V and draws 3 A. What is its resistance? If the resistance rises to 60 Ω, what is the new current?",
+   "steps": [
+    "Part 1: R = V / I = 120 V / 3 A = 40 Ω.",
+    "Part 2: the voltage is still 120 V. I = V / R = 120 V / 60 Ω = 2 A."
+   ],
+   "answer": "R = 40 Ω; new I = 2 A"
+  },
+  {
+   "id": "b3",
+   "group": "ws2",
+   "label": "Series 1",
+   "q": "Three resistors of 10 Ω, 15 Ω and 25 Ω are connected in series. What is the total resistance?",
+   "steps": [
+    "In series the resistances add up: Rt = R1 + R2 + R3.",
+    "Rt = 10 + 15 + 25 = 50 Ω."
+   ],
+   "answer": "Rt = 50 Ω"
+  },
+  {
+   "id": "b4",
+   "group": "ws2",
+   "label": "Series 2",
+   "q": "A 12 V battery is connected to 6 Ω, 4 Ω and 10 Ω in series. What is the current?",
+   "steps": [
+    "Step 1: Rt = 6 + 4 + 10 = 20 Ω.",
+    "Step 2: I = V / Rt = 12 V / 20 Ω = 0.6 A.",
+    "In series the same current flows through every resistor."
+   ],
+   "answer": "I = 0.6 A"
+  },
+  {
+   "id": "b5",
+   "group": "ws2",
+   "label": "Series 3",
+   "q": "A 24 V battery is in series with 8 Ω, 4 Ω and 12 Ω. What is the voltage drop across the 8 Ω resistor?",
+   "steps": [
+    "Step 1: Rt = 8 + 4 + 12 = 24 Ω.",
+    "Step 2: I = 24 V / 24 Ω = 1 A.",
+    "Step 3: V(8 Ω) = I × R = 1 A × 8 Ω = 8 V."
+   ],
+   "answer": "8 V"
+  },
+  {
+   "id": "b6",
+   "group": "ws2",
+   "label": "Series 4",
+   "q": "A 10 V battery is in series with 5 Ω and 15 Ω. What is the current?",
+   "steps": [
+    "Rt = 5 + 15 = 20 Ω.",
+    "I = 10 V / 20 Ω = 0.5 A."
+   ],
+   "answer": "I = 0.5 A"
+  },
+  {
+   "id": "b7",
+   "group": "ws2",
+   "label": "Series 5",
+   "q": "A 9 V battery is in series with 3 Ω, 6 Ω and 9 Ω. What is the current?",
+   "steps": [
+    "Rt = 3 + 6 + 9 = 18 Ω.",
+    "I = 9 V / 18 Ω = 0.5 A."
+   ],
+   "answer": "I = 0.5 A"
+  },
+  {
+   "id": "b8",
+   "group": "ws2",
+   "label": "Series 6",
+   "q": "A 10 V battery is connected to R1 = 2 Ω and R2 = 8 Ω in series. Find the current and the voltage drop across each resistor.",
+   "steps": [
+    "Rt = 2 + 8 = 10 Ω.",
+    "I = 10 V / 10 Ω = 1 A.",
+    "V(2 Ω) = 1 × 2 = 2 V; V(8 Ω) = 1 × 8 = 8 V.",
+    "Check: 2 + 8 = 10 V (the battery voltage)."
+   ],
+   "answer": "I = 1 A; 2 V and 8 V"
+  },
+  {
+   "id": "b9",
+   "group": "ws2",
+   "label": "Series 7",
+   "q": "A 50 V battery is connected to R1 = 10 Ω, R2 = 20 Ω and R3 = 30 Ω in series. Find the current and the voltage across each resistor.",
+   "steps": [
+    "Rt = 10 + 20 + 30 = 60 Ω.",
+    "I = 50 V / 60 Ω ≈ 0.83 A.",
+    "V(10 Ω) ≈ 8.3 V; V(20 Ω) ≈ 16.7 V; V(30 Ω) = 25 V.",
+    "Check: 8.3 + 16.7 + 25 = 50 V."
+   ],
+   "answer": "I ≈ 0.83 A; 8.3 V, 16.7 V, 25 V"
+  },
+  {
+   "id": "c1",
+   "group": "ws3",
+   "label": "Parallel a",
+   "q": "Two resistors, R1 = 6 Ω and R2 = 3 Ω, are in parallel. What is the total resistance Rt?",
+   "steps": [
+    "Two resistors in parallel: Rt = (R1 × R2) / (R1 + R2).",
+    "Rt = (6 × 3) / (6 + 3) = 18 / 9 = 2 Ω."
+   ],
+   "answer": "Rt = 2 Ω"
+  },
+  {
+   "id": "c2",
+   "group": "ws3",
+   "label": "Parallel b",
+   "q": "R1 = 4 Ω and R2 = 8 Ω are connected to a 12 V battery in parallel. Find the current in each resistor and the total current.",
+   "steps": [
+    "Each branch has the full 12 V.",
+    "I1 = 12 / 4 = 3 A; I2 = 12 / 8 = 1.5 A.",
+    "Total current: It = I1 + I2 = 4.5 A.",
+    "Check: Rt = 1/(1/4 + 1/8) = 8/3 ≈ 2.67 Ω and 12 / 2.67 ≈ 4.5 A."
+   ],
+   "answer": "I1 = 3 A, I2 = 1.5 A, It = 4.5 A"
+  },
+  {
+   "id": "c3",
+   "group": "ws3",
+   "label": "Parallel c",
+   "q": "R1 = 10 Ω, R2 = 5 Ω and R3 = 20 Ω are in parallel with a 15 V battery. Find the voltage across each resistor.",
+   "steps": [
+    "In parallel every branch has the battery voltage.",
+    "V1 = V2 = V3 = 15 V.",
+    "(Optional) Rt: 1/Rt = 1/10 + 1/5 + 1/20 = 7/20, so Rt ≈ 2.86 Ω and the total current is 15 / 2.86 ≈ 5.25 A."
+   ],
+   "answer": "15 V across each resistor"
+  },
+  {
+   "id": "c4",
+   "group": "ws3",
+   "label": "Parallel d",
+   "q": "R1 = 6 Ω, R2 = 3 Ω and R3 = 2 Ω are in parallel with a 12 V battery. Find Rt, the current in each resistor, and the total current.",
+   "steps": [
+    "1/Rt = 1/6 + 1/3 + 1/2 = 1/6 + 2/6 + 3/6 = 6/6 = 1, so Rt = 1 Ω.",
+    "I1 = 12 / 6 = 2 A; I2 = 12 / 3 = 4 A; I3 = 12 / 2 = 6 A.",
+    "Total: It = 2 + 4 + 6 = 12 A (check: 12 V / 1 Ω = 12 A)."
+   ],
+   "answer": "Rt = 1 Ω; I = 2 A, 4 A, 6 A; It = 12 A"
+  },
+  {
+   "id": "c5",
+   "group": "ws3",
+   "label": "Parallel e",
+   "q": "R1 = 12 Ω, R2 = 6 Ω and R3 = 4 Ω are in parallel with a 24 V battery. Find Rt, the current in each resistor, and the total current.",
+   "steps": [
+    "1/Rt = 1/12 + 1/6 + 1/4 = 1/12 + 2/12 + 3/12 = 6/12 = 1/2, so Rt = 2 Ω.",
+    "I1 = 24 / 12 = 2 A; I2 = 24 / 6 = 4 A; I3 = 24 / 4 = 6 A.",
+    "It = 12 A (check: 24 V / 2 Ω = 12 A)."
+   ],
+   "answer": "Rt = 2 Ω; I = 2 A, 4 A, 6 A; It = 12 A"
+  },
+  {
+   "id": "c6",
+   "group": "ws3",
+   "label": "Parallel f",
+   "q": "R1 = 10 Ω, R2 = 5 Ω, R3 = 2.5 Ω and R4 = 2 Ω are in parallel with a 20 V battery. Find Rt, the current in each resistor, and the total current.",
+   "steps": [
+    "1/Rt = 1/10 + 1/5 + 1/2.5 + 1/2 = 0.1 + 0.2 + 0.4 + 0.5 = 1.2, so Rt = 1/1.2 ≈ 0.83 Ω.",
+    "I1 = 20/10 = 2 A; I2 = 20/5 = 4 A; I3 = 20/2.5 = 8 A; I4 = 20/2 = 10 A.",
+    "It = 2 + 4 + 8 + 10 = 24 A (check: 20 V / 0.83 Ω ≈ 24 A)."
+   ],
+   "answer": "Rt ≈ 0.83 Ω; I = 2, 4, 8, 10 A; It = 24 A"
+  },
+  {
+   "id": "t1",
+   "group": "tb",
+   "label": "p. 114 · Ex. 3",
+   "q": "A car battery of 12 V stores a charge of 600 C. How much energy does it store?",
+   "steps": [
+    "Formula: V = E / Q, so E = V × Q.",
+    "E = 12 V × 600 C = 7200 J (7.2 kJ)."
+   ],
+   "answer": "7200 J"
+  },
+  {
+   "id": "t2",
+   "group": "tb",
+   "label": "p. 114 · Ex. 5",
+   "q": "A generator makes 360 C circulate in two minutes. What is the current? And what charge flows if 4 A flows for the same time?",
+   "steps": [
+    "Time in seconds: 2 min = 120 s.",
+    "Current: I = Q / t = 360 C / 120 s = 3 A.",
+    "Charge: Q = I × t = 4 A × 120 s = 480 C.",
+    "(The photo's wording is unclear; this is the most likely reading.)"
+   ],
+   "answer": "I = 3 A; Q = 480 C"
+  },
+  {
+   "id": "t3",
+   "group": "tb",
+   "label": "p. 114 · Ex. 4",
+   "q": "Air is an insulator, so how can lightning go through the clouds?",
+   "steps": [
+    "Normally air has almost no free charges, so it has very high resistance.",
+    "Between a cloud and the ground the voltage becomes enormous. The electric field is strong enough to ionise the air (create free charges).",
+    "For a moment the air conducts, and the discharge is a very large current in a very short time."
+   ],
+   "answer": "The very high voltage ionises the air, which then conducts"
+  },
+  {
+   "id": "t4",
+   "group": "tb",
+   "label": "p. 119 · Ex. 10",
+   "q": "A circuit has 24 V and a current of 0.5 A. What is the resistance?",
+   "steps": [
+    "Formula: R = V / I.",
+    "R = 24 V / 0.5 A = 48 Ω."
+   ],
+   "answer": "R = 48 Ω"
+  },
+  {
+   "id": "t5",
+   "group": "tb",
+   "label": "p. 119 · Ex. 11",
+   "q": "A 100 Ω bulb must carry 1.2 A. What voltage should it be connected to?",
+   "steps": [
+    "Formula: V = I × R.",
+    "V = 1.2 A × 100 Ω = 120 V."
+   ],
+   "answer": "V = 120 V"
+  },
+  {
+   "id": "t6",
+   "group": "tb",
+   "label": "p. 119 · Ex. 12",
+   "q": "A 90 Ω bulb is connected to 4.5 V. What current flows?",
+   "steps": [
+    "Formula: I = V / R.",
+    "I = 4.5 V / 90 Ω = 0.05 A = 50 mA."
+   ],
+   "answer": "I = 0.05 A (50 mA)"
+  },
+  {
+   "id": "t7",
+   "group": "tb",
+   "label": "p. 119 · Ex. 13",
+   "q": "Two circuits have the same resistance. The first has twice the current of the second. Will the voltage be the same in the second circuit?",
+   "steps": [
+    "V = I × R. If the first circuit has current 2I and the second has I, with the same R:",
+    "V1 = 2I × R and V2 = I × R, so V2 = V1 / 2.",
+    "No: the voltage in the second circuit is half the voltage of the first."
+   ],
+   "answer": "No, it is half"
+  },
+  {
+   "id": "t8",
+   "group": "tb",
+   "label": "p. 121 · Ex. 14",
+   "q": "In the circuits with light bulbs in series, which bulbs light up?",
+   "steps": [
+    "A bulb lights only if current can flow through a closed path that includes it.",
+    "These circuits have no open switch and no break, so the whole series path is closed.",
+    "Answer: all the bulbs light up."
+   ],
+   "answer": "All of them"
+  },
+  {
+   "id": "t9",
+   "group": "tb",
+   "label": "p. 121 · Ex. 15",
+   "q": "Each series branch from exercise 14 is connected to a 9 V battery. Find the current and the voltage across each resistor.",
+   "steps": [
+    "For each branch: Rt = sum of the resistances, I = 9 V / Rt, V = I × R of each resistor.",
+    "a) 10 + 5 = 15 Ω → I = 0.6 A; 6 V and 3 V.",
+    "b) 1 + 7 + 2 = 10 Ω → I = 0.9 A; 0.9 V, 6.3 V, 1.8 V.",
+    "c) 2 + 4 = 6 Ω → I = 1.5 A; 3 V and 6 V.",
+    "d) 4 + 4 = 8 Ω → I = 1.125 A; 4.5 V each.",
+    "e) 1 + 4 + 2 + 3 = 10 Ω → I = 0.9 A; 0.9, 3.6, 1.8, 2.7 V.",
+    "f) 3 + 4 + 5 = 12 Ω → I = 0.75 A; 2.25, 3, 3.75 V.",
+    "g) 3 + 4 + 5 + 6 = 18 Ω → I = 0.5 A; 1.5, 2, 2.5, 3 V."
+   ],
+   "answer": "See the list: each sums to 9 V"
+  },
+  {
+   "id": "t10",
+   "group": "tb",
+   "label": "p. 123 · Ex. 16a",
+   "q": "Four 100 Ω bulbs are in a single path with a 10 V battery. Find the total resistance, the current and the voltage across each bulb.",
+   "steps": [
+    "All four are in series: Rt = 4 × 100 = 400 Ω.",
+    "I = 10 V / 400 Ω = 0.025 A (25 mA).",
+    "V per bulb = 0.025 A × 100 Ω = 2.5 V (check: 4 × 2.5 = 10 V)."
+   ],
+   "answer": "Rt = 400 Ω; I = 25 mA; 2.5 V each"
+  },
+  {
+   "id": "t11",
+   "group": "tb",
+   "label": "p. 123 · Ex. 16b",
+   "q": "Five 100 Ω bulbs in series with a 10 V battery. Find the current and the voltage across each bulb.",
+   "steps": [
+    "Rt = 5 × 100 = 500 Ω.",
+    "I = 10 / 500 = 0.02 A (20 mA).",
+    "V per bulb = 0.02 × 100 = 2 V (check: 5 × 2 = 10 V)."
+   ],
+   "answer": "I = 20 mA; 2 V each"
+  },
+  {
+   "id": "t12",
+   "group": "tb",
+   "label": "p. 131 · Ex. 20",
+   "q": "What causes the Joule effect in transmission, and why do we use high voltage?",
+   "steps": [
+    "Current flowing through the resistance of the cables produces heat. That energy is lost.",
+    "Power lost in the cables ∝ I² × R, so less current means much less loss.",
+    "For the same power, higher voltage means lower current. That is why the voltage is raised before transmission."
+   ],
+   "answer": "The Joule effect loses energy as heat in the cables; high voltage lowers the current and the loss"
+  },
+  {
+   "id": "t13",
+   "group": "tb",
+   "label": "p. 133 · Ex. 25",
+   "q": "A TV is 40 inches. How many centimetres is that? How many cm in an inch?",
+   "steps": [
+    "1 inch = 2.54 cm.",
+    "40 in × 2.54 cm/in = 101.6 cm."
+   ],
+   "answer": "101.6 cm (1 in = 2.54 cm)"
+  },
+  {
+   "id": "t14",
+   "group": "tb",
+   "label": "p. 118 · Ex. 8",
+   "q": "Draw a circuit with a battery, a normally-open (N.O.) push button and a buzzer.",
+   "steps": [
+    "Use the symbols: battery, N.O. push button, buzzer.",
+    "Connect them in series in one loop: battery + → push button → buzzer → battery −.",
+    "The buzzer sounds only while the button is pressed, because the N.O. button is open otherwise."
+   ],
+   "answer": "Series loop: battery, N.O. button, buzzer"
+  }
+ ]
+}

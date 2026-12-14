@@ -1,0 +1,114 @@
+[
+ {
+  "id": "topic-1",
+  "num": 1,
+  "short": "Circuitos",
+  "title": "Circuitos eléctricos",
+  "pages": "p. 112",
+  "html": "<p><img src=\"img/p112_circuitos.jpg\" alt=\"Página 112: circuitos eléctricos\" /></p>\n<p><img src=\"img/diag01_circuit.svg\" alt=\"Diagrama de ejemplo: un circuito cerrado (pila, interruptor, lámpara, cables)\" /></p>\n<ul>\n<li>Un circuito es un <strong>camino cerrado</strong> de cables y componentes por el que circula la corriente.</li>\n<li>Necesita un <strong>generador</strong> (pila), <strong>conductores</strong> y al menos un <strong>receptor</strong>. Los elementos de control y de protección son opcionales.</li>\n<li>Átomos: protones (+), electrones (−). 1 culombio = 6,24 · 10¹⁸ electrones.</li>\n<li>Circuito abierto = no puede circular la corriente. Circuito cerrado = la corriente circula.</li>\n</ul>"
+ },
+ {
+  "id": "topic-2",
+  "num": 2,
+  "short": "Generadores",
+  "title": "Generadores eléctricos",
+  "pages": "p. 113",
+  "html": "<p><img src=\"img/p113_generadores.jpg\" alt=\"Página 113: generadores, corriente alterna y continua\" /></p>\n<p><img src=\"img/diag02_generators.svg\" alt=\"Diagrama de ejemplo: corriente continua frente a alterna, y los símbolos de pila y alternador\" /></p>\n<ul>\n<li><strong>Pilas</strong>: energía química → electricidad. Corriente continua (CC), con valor constante.</li>\n<li><strong>Alternadores</strong>: producen <strong>corriente alterna (CA)</strong>. La red eléctrica de las casas es CA.</li>\n<li><strong>Fuente de alimentación</strong>: convierte CA → CC, por ejemplo dentro de un ordenador.</li>\n<li><strong>Tensión</strong> = energía que se entrega por cada unidad de carga. El voltio lleva el nombre de Volta.</li>\n</ul>"
+ },
+ {
+  "id": "topic-3",
+  "num": 3,
+  "short": "Conductores",
+  "title": "Conductores, aislantes e intensidad",
+  "pages": "p. 114",
+  "html": "<p><img src=\"img/p114_conductores.jpg\" alt=\"Página 114: conductores y aislantes\" /></p>\n<p><img src=\"img/diag03_conductors.svg\" alt=\"Diagrama de ejemplo: el cobre deja pasar la corriente, el plástico no\" /></p>\n<ul>\n<li><strong>Conductores</strong> (metales): baja resistencia. <strong>Aislantes</strong> (papel, plástico, vidrio, cerámica): alta resistencia. <strong>Semiconductores</strong> (silicio, germanio): dependen de las condiciones; se usan en diodos y transistores.</li>\n<li><strong>Intensidad de corriente</strong> = carga que pasa por unidad de tiempo: I = Q / t. Unidad: amperio (A), en honor a Ampère. Se mide con un amperímetro (galvanómetro en el libro).</li>\n</ul>"
+ },
+ {
+  "id": "topic-4",
+  "num": 4,
+  "short": "Receptores",
+  "title": "Receptores",
+  "pages": "pp. 115–116",
+  "html": "<p><img src=\"img/p115_bombillas.jpg\" alt=\"Página 115: tipos de bombillas\" /></p>\n<p><img src=\"img/diag04_loads.svg\" alt=\"Diagrama de ejemplo: receptores habituales y sus símbolos\" /></p>\n<ul>\n<li><strong>Bombillas</strong>:\n<ul>\n<li>Incandescentes y halógenas: poco eficientes y de vida corta. Está prohibida su fabricación y venta en la UE (desde 2018).</li>\n<li>Fluorescentes y fluorescentes compactas (CFL): entre un 50 y un 80 % menos de energía. Contienen mercurio, así que deben reciclarse.</li>\n<li><strong>LED</strong>: alrededor de un 90 % menos de energía que las incandescentes, hasta 25 000 horas de vida.</li>\n</ul></li>\n<li><strong>Elementos calefactores</strong>: efecto Joule (electricidad → calor). El calor se transmite por <strong>conducción</strong> (plancha), <strong>convección</strong> (secador de pelo) o <strong>radiación</strong> (estufa de infrarrojos).</li>\n<li><strong>Motores</strong>: electricidad → movimiento (motores de corriente continua; bombas de lavadoras y batidoras). <strong>Relé electromagnético</strong>: usa una bobina y un imán para conmutar otro circuito.</li>\n<li><strong>Otros receptores</strong>: altavoces y zumbadores (sonido), timbres.</li>\n</ul>"
+ },
+ {
+  "id": "topic-5",
+  "num": 5,
+  "short": "Control",
+  "title": "Elementos de control y protección",
+  "pages": "p. 117",
+  "html": "<p><img src=\"img/p117_interruptores.jpg\" alt=\"Página 117: interruptores, pulsadores e interruptores de conmutación\" /></p>\n<p><img src=\"img/diag05_control.svg\" alt=\"Diagrama de ejemplo: interruptor, pulsadores N.A. y N.C., conmutador\" /></p>\n<ul>\n<li><strong>Interruptor</strong>: abre o cierra el circuito y se queda en esa posición.</li>\n<li><strong>Pulsador</strong>: solo funciona mientras se pulsa.\n<ul>\n<li><strong>N.A.</strong> (normalmente abierto): el circuito está abierto sin pulsar; se cierra al pulsar (timbre).</li>\n<li><strong>N.C.</strong> (normalmente cerrado): el circuito está cerrado sin pulsar; se abre al pulsar.</li>\n</ul></li>\n<li><strong>Conmutador</strong> (interruptor de cruce / de doble vía): cambia cuál de dos circuitos está cerrado. Se usa para encender la luz de un pasillo desde dos puntos.</li>\n<li><strong>Fusible / interruptor automático</strong>: corta el circuito si la intensidad es demasiado alta.</li>\n</ul>"
+ },
+ {
+  "id": "topic-6",
+  "num": 6,
+  "short": "Símbolos",
+  "title": "Símbolos electrónicos",
+  "pages": "p. 118",
+  "html": "<p><img src=\"img/p118_simbolos.jpg\" alt=\"Página 118: tabla de símbolos electrónicos\" /></p>\n<p><img src=\"img/diag06_symbols.svg\" alt=\"Diagrama de ejemplo: los símbolos que hay que memorizar\" /></p>\n<p>Memoriza estos símbolos de la tabla: pila, pila recargable, alternador, cable, resistencia, bombilla, zumbador, motor, interruptor, pulsador N.A., pulsador N.C., conmutador y fusible. El libro pide dibujar un circuito con pila + pulsador N.A. + zumbador, y otro con lámpara, zumbador y motor controlados por un único pulsador.</p>"
+ },
+ {
+  "id": "topic-7",
+  "num": 7,
+  "short": "Ley de Ohm",
+  "title": "Resistencia eléctrica y ley de Ohm",
+  "pages": "p. 119",
+  "html": "<p><img src=\"img/p119_resistencia.jpg\" alt=\"Página 119: resistencia eléctrica y ley de Ohm\" /></p>\n<p><img src=\"img/diag07_ohm.svg\" alt=\"Diagrama de ejemplo: triángulo de la ley de Ohm con ejemplos\" /></p>\n<ul>\n<li>La resistencia es la oposición a la corriente. Unidad: <strong>ohmio (Ω)</strong>.</li>\n<li><strong>Ley de Ohm</strong>: la intensidad es directamente proporcional a la tensión e inversamente proporcional a la resistencia. Fórmula: <strong>I = V / R</strong>.</li>\n<li>Usa el triángulo <strong>V | I · R | R = V / I</strong> (tapa la magnitud que buscas).</li>\n<li>Ejemplos del libro:\n<ul>\n<li>5 V sobre 100 Ω → I = 0,05 A = 50 mA.</li>\n<li>1,5 A a través de 3 Ω → V = 4,5 V.</li>\n<li>0,25 A con una pila de 9 V → R = 36 Ω.</li>\n</ul></li>\n</ul>"
+ },
+ {
+  "id": "topic-8",
+  "num": 8,
+  "short": "Serie",
+  "title": "Circuitos en serie",
+  "pages": "pp. 120–121",
+  "html": "<p><img src=\"img/p120_serie.jpg\" alt=\"Página 120: circuitos en serie\" /></p>\n<p><img src=\"img/diag08_series.svg\" alt=\"Diagrama de ejemplo: circuito en serie con 10 V, 3 Ω y 7 Ω\" /></p>\n<ul>\n<li>Resistencias una detrás de otra, en un único camino.</li>\n<li><strong>Rt = R1 + R2 + …</strong></li>\n<li><strong>La misma intensidad</strong> en todos los elementos: I = I1 = I2 = …</li>\n<li><strong>La tensión se reparte</strong>: V_pila = V1 + V2 + …</li>\n<li>Ejemplo del libro: pila de 10 V, 3 Ω y 7 Ω → Rt = 10 Ω, I = 1 A, V1 = 3 V, V2 = 7 V (3 + 7 = 10 V ✓).</li>\n<li><strong>Si una resistencia se rompe, todo se para.</strong></li>\n</ul>"
+ },
+ {
+  "id": "topic-9",
+  "num": 9,
+  "short": "Paralelo",
+  "title": "Circuitos en paralelo",
+  "pages": "pp. 122–123",
+  "html": "<p><img src=\"img/p122_paralelo.jpg\" alt=\"Página 122: circuitos en paralelo\" /></p>\n<p><img src=\"img/diag09_parallel.svg\" alt=\"Diagrama de ejemplo: circuito en paralelo con 12 V, 3 Ω y 6 Ω\" /></p>\n<ul>\n<li>Los elementos están conectados entre los mismos dos puntos, así que hay varios caminos.</li>\n<li><strong>1/Rt = 1/R1 + 1/R2 + …</strong> Para dos resistencias: <strong>Rt = R1·R2 / (R1 + R2)</strong>.</li>\n<li><strong>La misma tensión</strong> en cada rama (igual a la de la pila).</li>\n<li><strong>La intensidad total se reparte</strong>: I_total = I1 + I2 + …, con I = V/R en cada rama.</li>\n<li>Ejemplo del libro: pila de 12 V, 3 Ω ∥ 6 Ω → Rt = 2 Ω, I_total = 6 A, I1 = 4 A, I2 = 2 A.</li>\n<li>Ejemplo del libro: 6 Ω, 4 Ω y 12 Ω en paralelo → 1/Rt = 1/6 + 1/4 + 1/12 = 6/12 → Rt = 2 Ω.</li>\n<li><strong>Si una rama se rompe, las demás siguen funcionando.</strong> Así funciona la instalación eléctrica de una casa.</li>\n<li><strong>Comprobación clave:</strong> la resistencia total en paralelo es siempre menor que la menor de las resistencias.</li>\n</ul>"
+ },
+ {
+  "id": "topic-10",
+  "num": 10,
+  "short": "Protoboard",
+  "title": "Tinkercad y la placa de prototipos",
+  "pages": "pp. 124–126",
+  "html": "<p><img src=\"img/p124_protoboard.jpg\" alt=\"Página 124: la placa de prototipos, montaje en serie y en paralelo\" /></p>\n<p><img src=\"img/diag10_protoboard.svg\" alt=\"Diagrama de ejemplo: qué agujeros de la placa de prototipos están conectados\" /></p>\n<ul>\n<li><strong>Placa de prototipos</strong> (protoboard / breadboard): los agujeros se unen por columnas. Las filas largas de los laterales son raíles de alimentación.</li>\n<li><strong>Tinkercad</strong> (aplicación gratuita en línea, tinkercad.com): simula circuitos. Usa el <strong>multímetro</strong> para leer V e I. Pulsa <strong>Simular</strong> para ejecutarlo.</li>\n<li>Ejercicios: monta un circuito en serie y otro en paralelo con una pila de 9 V; compara los valores medidos con tus cálculos.</li>\n<li>Código de colores de las resistencias: no aparece en las fotos, pero es útil. Negro 0, marrón 1, rojo 2, naranja 3, amarillo 4, verde 5, azul 6, violeta 7, gris 8, blanco 9.</li>\n</ul>"
+ },
+ {
+  "id": "topic-11",
+  "num": 11,
+  "short": "Energías",
+  "title": "Fuentes de energía",
+  "pages": "pp. 127–129",
+  "html": "<p><img src=\"img/p127_energias.jpg\" alt=\"Página 127: fuentes de energía y parques eólicos\" /></p>\n<p><img src=\"img/diag11_energy_sources.svg\" alt=\"Diagrama de ejemplo: fuentes de energía renovables y no renovables\" /></p>\n<ul>\n<li><strong>Fuentes primarias</strong>: se encuentran en la naturaleza: sol, viento, agua, carbón, petróleo, gas, uranio, biomasa.</li>\n<li><strong>Fuentes secundarias</strong>: se obtienen transformando las primarias: electricidad, gasolina.</li>\n<li><strong>Renovables</strong>: se regeneran más deprisa de lo que las consumimos (sol, viento, agua, biomasa, geotermia).</li>\n<li><strong>No renovables</strong>: limitadas (carbón, petróleo, gas natural, uranio).</li>\n<li>Fuentes principales:\n<ul>\n<li><strong>Solar</strong>: paneles fotovoltaicos (sol → electricidad) y solar térmica (sol → calor).</li>\n<li><strong>Eólica</strong>: parques eólicos en costas o llanuras.</li>\n<li><strong>Hidroeléctrica</strong> (presa, turbina). Energía <strong>mareomotriz</strong> y <strong>undimotriz</strong>.</li>\n<li><strong>Geotérmica</strong>: calor interno de la Tierra.</li>\n<li><strong>Biomasa</strong>: quemar materia orgánica o biodiésel.</li>\n<li><strong>Térmicas</strong> (carbón, gas, biomasa) y <strong>nuclear</strong>: el calor produce vapor que mueve la turbina.</li>\n<li><strong>Fisión nuclear</strong>: un neutrón divide un núcleo de uranio-235, liberando energía y más neutrones (reacción en cadena).</li>\n</ul></li>\n</ul>"
+ },
+ {
+  "id": "topic-12",
+  "num": 12,
+  "short": "Transporte",
+  "title": "Generación y transporte",
+  "pages": "pp. 130–131",
+  "html": "<p><img src=\"img/p130_centrales.jpg\" alt=\"Página 130: alternador y central nuclear\" /></p>\n<p><img src=\"img/diag12_transmission.svg\" alt=\"Diagrama de ejemplo: desde la central eléctrica hasta la casa\" /></p>\n<ul>\n<li><strong>Alternador</strong> = inducción electromagnética: un rotor (imanes) gira dentro de bobinas fijas (estátor) y genera CA.</li>\n<li><strong>Central eléctrica</strong>: fuente de energía → calor/agua/viento → turbina → alternador → electricidad.</li>\n<li><strong>Transporte</strong>:\n<ol type=\"1\">\n<li>Se genera a 5–25 kV (media tensión).</li>\n<li>Un <strong>transformador elevador</strong> la sube a 220–400 kV (alta tensión). Motivo: <strong>se pierde menos energía en forma de calor</strong> (efecto Joule), porque para la misma potencia, a mayor tensión, menor intensidad.</li>\n<li>Las líneas de transporte la llevan a largas distancias.</li>\n<li>Una <strong>subestación</strong> vuelve a bajar la tensión. Las líneas de distribución funcionan a unos 12 kV.</li>\n<li>Último paso: <strong>690 V</strong> para la industria y <strong>230 V</strong> para las casas.</li>\n</ol></li>\n</ul>"
+ },
+ {
+  "id": "topic-13",
+  "num": 13,
+  "short": "Eficiencia",
+  "title": "Eficiencia energética y etiquetas",
+  "pages": "pp. 132–133",
+  "html": "<p><img src=\"img/p132_eficiencia.jpg\" alt=\"Página 132: eficiencia energética\" /></p>\n<p><img src=\"img/diag13_efficiency.svg\" alt=\"Diagrama de ejemplo: eficiencia y etiqueta energética\" /></p>\n<ul>\n<li><strong>Eficiencia</strong> = energía útil / energía suministrada. Cuanta más energía útil, más eficiente.</li>\n<li><strong>Etiqueta energética de la UE</strong>: clases de <strong>A (eficiente) a G (poco eficiente)</strong>, consumo anual de electricidad en kWh y otros datos (ruido, consumo de agua, etc.).</li>\n<li>Actividad de la p. 133: compara la nevera antigua y la nueva; convierte pulgadas de televisor a cm; pictogramas.</li>\n</ul>"
+ },
+ {
+  "id": "topic-14",
+  "num": 14,
+  "short": "Vida diaria",
+  "title": "La electricidad en la vida cotidiana y el proyecto de ahorro",
+  "pages": "págs. 110–111",
+  "html": "<p><img src=\"img/p110_electricidad.jpg\" alt=\"Página 110: la electricidad en la vida cotidiana\" /></p>\n<p><img src=\"img/diag14_hub.svg\" alt=\"Diagrama de ejemplo: la electricidad se convierte en luz, calor, movimiento y sonido\" /></p>\n<ul>\n<li>La electricidad es fácil de generar, transformar y transportar, pero difícil de almacenar en grandes cantidades.</li>\n<li>Proyecto (p. 111): calcula cuánto dinero ahorraría una bombilla LED frente a una antigua (vatios, horas, días, precio del kWh) y escribe una carta con recomendaciones para el director del centro.</li>\n</ul>"
+ }
+]

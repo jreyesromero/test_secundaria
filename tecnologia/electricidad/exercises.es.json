@@ -1,0 +1,489 @@
+{
+ "groups": {
+  "ws1": "Hoja 1 · Voltaje, carga e intensidad",
+  "ws2": "Hoja 2 · Ohm y circuitos en serie",
+  "ws3": "Hoja 3 · Circuitos en paralelo",
+  "tb": "Libro de texto · Unidad 5"
+ },
+ "exercises": [
+  {
+   "id": "a1",
+   "group": "ws1",
+   "label": "Voltaje 1",
+   "q": "Una carga de Q = 2 C se mueve por una diferencia de potencial y gana W = 30 J de energía. ¿Cuál es la tensión V?",
+   "steps": [
+    "Fórmula: V = W / Q (1 V = 1 J por cada 1 C).",
+    "V = 30 J / 2 C = 15 V."
+   ],
+   "answer": "V = 15 V"
+  },
+  {
+   "id": "a2",
+   "group": "ws1",
+   "label": "Voltaje 2",
+   "q": "Una diferencia de potencial de V = 12 V mueve Q = 3 C de carga. ¿Cuánta energía W se transfiere?",
+   "steps": [
+    "Fórmula: W = V × Q.",
+    "W = 12 V × 3 C = 36 J."
+   ],
+   "answer": "W = 36 J"
+  },
+  {
+   "id": "a3",
+   "group": "ws1",
+   "label": "Voltaje 3",
+   "q": "Una bombilla consume W = 60 J con una pila de V = 20 V. ¿Cuánta carga Q pasa por la bombilla?",
+   "steps": [
+    "Fórmula: Q = W / V.",
+    "Q = 60 J / 20 V = 3 C."
+   ],
+   "answer": "Q = 3 C"
+  },
+  {
+   "id": "a4",
+   "group": "ws1",
+   "label": "Intensidad 1",
+   "q": "Una carga de 10 C pasa por un conductor en 2 s. ¿Cuál es la intensidad?",
+   "steps": [
+    "Fórmula: I = Q / t.",
+    "I = 10 C / 2 s = 5 A."
+   ],
+   "answer": "I = 5 A"
+  },
+  {
+   "id": "a5",
+   "group": "ws1",
+   "label": "Intensidad 2",
+   "q": "Una intensidad de 5 A circula por un cable durante 4 s. ¿Cuánta carga pasa?",
+   "steps": [
+    "Fórmula: Q = I × t.",
+    "Q = 5 A × 4 s = 20 C."
+   ],
+   "answer": "Q = 20 C"
+  },
+  {
+   "id": "a6",
+   "group": "ws1",
+   "label": "Intensidad 3",
+   "q": "Por un conductor pasan 15 C y la intensidad es de 3 A. ¿Cuánto tarda la carga en pasar?",
+   "steps": [
+    "Fórmula: t = Q / I.",
+    "t = 15 C / 3 A = 5 s."
+   ],
+   "answer": "t = 5 s"
+  },
+  {
+   "id": "a7",
+   "group": "ws1",
+   "label": "Intensidad 4",
+   "q": "Una intensidad de 8 A circula durante 6 s. ¿Cuánta carga pasa?",
+   "steps": [
+    "Fórmula: Q = I × t.",
+    "Q = 8 A × 6 s = 48 C."
+   ],
+   "answer": "Q = 48 C"
+  },
+  {
+   "id": "a8",
+   "group": "ws1",
+   "label": "Intensidad 5",
+   "q": "Una carga de 24 C pasa por un conductor en 4 s. ¿Cuál es la intensidad?",
+   "steps": [
+    "Fórmula: I = Q / t.",
+    "I = 24 C / 4 s = 6 A."
+   ],
+   "answer": "I = 6 A"
+  },
+  {
+   "id": "a9",
+   "group": "ws1",
+   "label": "Intensidad 6",
+   "q": "Una carga de 40 C pasa por un cable con una intensidad de 10 A. ¿Cuánto tarda?",
+   "steps": [
+    "Fórmula: t = Q / I.",
+    "t = 40 C / 10 A = 4 s."
+   ],
+   "answer": "t = 4 s"
+  },
+  {
+   "id": "a10",
+   "group": "ws1",
+   "label": "Ohm 1",
+   "q": "Un circuito tiene una resistencia de 8 Ω y una intensidad de 2 A. ¿Cuál es la tensión?",
+   "steps": [
+    "Fórmula: V = I × R.",
+    "V = 2 A × 8 Ω = 16 V."
+   ],
+   "answer": "V = 16 V"
+  },
+  {
+   "id": "a11",
+   "group": "ws1",
+   "label": "Ohm 2",
+   "q": "La tensión en un circuito es de 24 V y la resistencia es de 12 Ω. ¿Cuál es la intensidad?",
+   "steps": [
+    "Fórmula: I = V / R.",
+    "I = 24 V / 12 Ω = 2 A."
+   ],
+   "answer": "I = 2 A"
+  },
+  {
+   "id": "a12",
+   "group": "ws1",
+   "label": "Ohm 3",
+   "q": "Un circuito tiene una intensidad de 5 A cuando se aplica una tensión de 40 V. ¿Cuál es la resistencia?",
+   "steps": [
+    "Fórmula: R = V / I.",
+    "R = 40 V / 5 A = 8 Ω."
+   ],
+   "answer": "R = 8 Ω"
+  },
+  {
+   "id": "b1",
+   "group": "ws2",
+   "label": "Problema 4",
+   "q": "Un circuito tiene R = 10 Ω y V = 50 V. Calcula la intensidad. Después, calcula la tensión si la resistencia baja a 5 Ω pero la intensidad se mantiene.",
+   "steps": [
+    "Parte 1: I = V / R = 50 V / 10 Ω = 5 A.",
+    "Parte 2: la intensidad sigue siendo 5 A. V = I × R = 5 A × 5 Ω = 25 V.",
+    "Conclusión: con una intensidad fija, menos resistencia significa menos tensión."
+   ],
+   "answer": "I = 5 A; V = 25 V"
+  },
+  {
+   "id": "b2",
+   "group": "ws2",
+   "label": "Problema 5",
+   "q": "Un electrodoméstico funciona a 120 V y consume 3 A. ¿Cuál es su resistencia? Si la resistencia sube a 60 Ω, ¿cuál es la nueva intensidad?",
+   "steps": [
+    "Parte 1: R = V / I = 120 V / 3 A = 40 Ω.",
+    "Parte 2: la tensión sigue siendo 120 V. I = V / R = 120 V / 60 Ω = 2 A."
+   ],
+   "answer": "R = 40 Ω; nueva I = 2 A"
+  },
+  {
+   "id": "b3",
+   "group": "ws2",
+   "label": "Serie 1",
+   "q": "Tres resistencias de 10 Ω, 15 Ω y 25 Ω están en serie. ¿Cuál es la resistencia total?",
+   "steps": [
+    "En serie las resistencias se suman: Rt = R1 + R2 + R3.",
+    "Rt = 10 + 15 + 25 = 50 Ω."
+   ],
+   "answer": "Rt = 50 Ω"
+  },
+  {
+   "id": "b4",
+   "group": "ws2",
+   "label": "Serie 2",
+   "q": "Una pila de 12 V está conectada en serie con 6 Ω, 4 Ω y 10 Ω. ¿Cuál es la intensidad?",
+   "steps": [
+    "Paso 1: Rt = 6 + 4 + 10 = 20 Ω.",
+    "Paso 2: I = V / Rt = 12 V / 20 Ω = 0,6 A.",
+    "En serie, por todas las resistencias pasa la misma intensidad."
+   ],
+   "answer": "I = 0,6 A"
+  },
+  {
+   "id": "b5",
+   "group": "ws2",
+   "label": "Serie 3",
+   "q": "Una pila de 24 V está en serie con 8 Ω, 4 Ω y 12 Ω. ¿Cuál es la caída de tensión en la resistencia de 8 Ω?",
+   "steps": [
+    "Paso 1: Rt = 8 + 4 + 12 = 24 Ω.",
+    "Paso 2: I = 24 V / 24 Ω = 1 A.",
+    "Paso 3: V(8 Ω) = I × R = 1 A × 8 Ω = 8 V."
+   ],
+   "answer": "8 V"
+  },
+  {
+   "id": "b6",
+   "group": "ws2",
+   "label": "Serie 4",
+   "q": "Una pila de 10 V está en serie con 5 Ω y 15 Ω. ¿Cuál es la intensidad?",
+   "steps": [
+    "Rt = 5 + 15 = 20 Ω.",
+    "I = 10 V / 20 Ω = 0,5 A."
+   ],
+   "answer": "I = 0,5 A"
+  },
+  {
+   "id": "b7",
+   "group": "ws2",
+   "label": "Serie 5",
+   "q": "Una pila de 9 V está en serie con 3 Ω, 6 Ω y 9 Ω. ¿Cuál es la intensidad?",
+   "steps": [
+    "Rt = 3 + 6 + 9 = 18 Ω.",
+    "I = 9 V / 18 Ω = 0,5 A."
+   ],
+   "answer": "I = 0,5 A"
+  },
+  {
+   "id": "b8",
+   "group": "ws2",
+   "label": "Serie 6",
+   "q": "Una pila de 10 V está conectada a R1 = 2 Ω y R2 = 8 Ω en serie. Calcula la intensidad y la caída de tensión en cada resistencia.",
+   "steps": [
+    "Rt = 2 + 8 = 10 Ω.",
+    "I = 10 V / 10 Ω = 1 A.",
+    "V(2 Ω) = 1 × 2 = 2 V; V(8 Ω) = 1 × 8 = 8 V.",
+    "Comprobación: 2 + 8 = 10 V (la tensión de la pila)."
+   ],
+   "answer": "I = 1 A; 2 V y 8 V"
+  },
+  {
+   "id": "b9",
+   "group": "ws2",
+   "label": "Serie 7",
+   "q": "Una pila de 50 V está conectada a R1 = 10 Ω, R2 = 20 Ω y R3 = 30 Ω en serie. Calcula la intensidad y la tensión en cada resistencia.",
+   "steps": [
+    "Rt = 10 + 20 + 30 = 60 Ω.",
+    "I = 50 V / 60 Ω ≈ 0,83 A.",
+    "V(10 Ω) ≈ 8,3 V; V(20 Ω) ≈ 16,7 V; V(30 Ω) = 25 V.",
+    "Comprobación: 8,3 + 16,7 + 25 = 50 V."
+   ],
+   "answer": "I ≈ 0,83 A; 8,3 V, 16,7 V, 25 V"
+  },
+  {
+   "id": "c1",
+   "group": "ws3",
+   "label": "Paralelo a",
+   "q": "Dos resistencias, R1 = 6 Ω y R2 = 3 Ω, están en paralelo. ¿Cuál es la resistencia total Rt?",
+   "steps": [
+    "Dos resistencias en paralelo: Rt = (R1 × R2) / (R1 + R2).",
+    "Rt = (6 × 3) / (6 + 3) = 18 / 9 = 2 Ω."
+   ],
+   "answer": "Rt = 2 Ω"
+  },
+  {
+   "id": "c2",
+   "group": "ws3",
+   "label": "Paralelo b",
+   "q": "R1 = 4 Ω y R2 = 8 Ω están conectadas en paralelo a una pila de 12 V. Calcula la intensidad en cada resistencia y la intensidad total.",
+   "steps": [
+    "Cada rama tiene los 12 V completos.",
+    "I1 = 12 / 4 = 3 A; I2 = 12 / 8 = 1,5 A.",
+    "Intensidad total: It = I1 + I2 = 4,5 A.",
+    "Comprobación: Rt = 1/(1/4 + 1/8) = 8/3 ≈ 2,67 Ω y 12 / 2,67 ≈ 4,5 A."
+   ],
+   "answer": "I1 = 3 A, I2 = 1,5 A, It = 4,5 A"
+  },
+  {
+   "id": "c3",
+   "group": "ws3",
+   "label": "Paralelo c",
+   "q": "R1 = 10 Ω, R2 = 5 Ω y R3 = 20 Ω están en paralelo con una pila de 15 V. Calcula la tensión en cada resistencia.",
+   "steps": [
+    "En paralelo cada rama tiene la tensión de la pila.",
+    "V1 = V2 = V3 = 15 V.",
+    "(Opcional) Rt: 1/Rt = 1/10 + 1/5 + 1/20 = 7/20, así que Rt ≈ 2,86 Ω y la intensidad total es 15 / 2,86 ≈ 5,25 A."
+   ],
+   "answer": "15 V en cada resistencia"
+  },
+  {
+   "id": "c4",
+   "group": "ws3",
+   "label": "Paralelo d",
+   "q": "R1 = 6 Ω, R2 = 3 Ω y R3 = 2 Ω están en paralelo con una pila de 12 V. Calcula Rt, la intensidad en cada resistencia y la intensidad total.",
+   "steps": [
+    "1/Rt = 1/6 + 1/3 + 1/2 = 1/6 + 2/6 + 3/6 = 6/6 = 1, así que Rt = 1 Ω.",
+    "I1 = 12 / 6 = 2 A; I2 = 12 / 3 = 4 A; I3 = 12 / 2 = 6 A.",
+    "Total: It = 2 + 4 + 6 = 12 A (comprobación: 12 V / 1 Ω = 12 A)."
+   ],
+   "answer": "Rt = 1 Ω; I = 2 A, 4 A, 6 A; It = 12 A"
+  },
+  {
+   "id": "c5",
+   "group": "ws3",
+   "label": "Paralelo e",
+   "q": "R1 = 12 Ω, R2 = 6 Ω y R3 = 4 Ω están en paralelo con una pila de 24 V. Calcula Rt, la intensidad en cada resistencia y la intensidad total.",
+   "steps": [
+    "1/Rt = 1/12 + 1/6 + 1/4 = 1/12 + 2/12 + 3/12 = 6/12 = 1/2, así que Rt = 2 Ω.",
+    "I1 = 24 / 12 = 2 A; I2 = 24 / 6 = 4 A; I3 = 24 / 4 = 6 A.",
+    "It = 12 A (comprobación: 24 V / 2 Ω = 12 A)."
+   ],
+   "answer": "Rt = 2 Ω; I = 2 A, 4 A, 6 A; It = 12 A"
+  },
+  {
+   "id": "c6",
+   "group": "ws3",
+   "label": "Paralelo f",
+   "q": "R1 = 10 Ω, R2 = 5 Ω, R3 = 2,5 Ω y R4 = 2 Ω están en paralelo con una pila de 20 V. Calcula Rt, la intensidad en cada resistencia y la intensidad total.",
+   "steps": [
+    "1/Rt = 1/10 + 1/5 + 1/2,5 + 1/2 = 0,1 + 0,2 + 0,4 + 0,5 = 1,2, así que Rt = 1/1,2 ≈ 0,83 Ω.",
+    "I1 = 20/10 = 2 A; I2 = 20/5 = 4 A; I3 = 20/2,5 = 8 A; I4 = 20/2 = 10 A.",
+    "It = 2 + 4 + 8 + 10 = 24 A (comprobación: 20 V / 0,83 Ω ≈ 24 A)."
+   ],
+   "answer": "Rt ≈ 0,83 Ω; I = 2, 4, 8, 10 A; It = 24 A"
+  },
+  {
+   "id": "t1",
+   "group": "tb",
+   "label": "pág. 114 · Ej. 3",
+   "q": "Una batería de coche de 12 V tiene una carga de 600 C. ¿Cuánta energía almacena?",
+   "steps": [
+    "Fórmula: V = E / Q, así que E = V × Q.",
+    "E = 12 V × 600 C = 7200 J (7,2 kJ)."
+   ],
+   "answer": "7200 J"
+  },
+  {
+   "id": "t2",
+   "group": "tb",
+   "label": "pág. 114 · Ej. 5",
+   "q": "Un generador hace circular 360 C en dos minutos. ¿Cuál es la intensidad? ¿Y qué carga pasa si circulan 4 A durante el mismo tiempo?",
+   "steps": [
+    "Tiempo en segundos: 2 min = 120 s.",
+    "Intensidad: I = Q / t = 360 C / 120 s = 3 A.",
+    "Carga: Q = I × t = 4 A × 120 s = 480 C.",
+    "(El enunciado de la foto no es del todo claro; esta es la lectura más probable.)"
+   ],
+   "answer": "I = 3 A; Q = 480 C"
+  },
+  {
+   "id": "t3",
+   "group": "tb",
+   "label": "pág. 114 · Ej. 4",
+   "q": "El aire es un aislante, entonces ¿cómo puede un rayo atravesar las nubes?",
+   "steps": [
+    "Normalmente el aire tiene casi ninguna carga libre, así que tiene una resistencia muy alta.",
+    "Entre una nube y el suelo la tensión llega a ser enorme. El campo eléctrico es tan intenso que ioniza el aire (crea cargas libres).",
+    "Durante un instante el aire conduce, y la descarga es una intensidad muy grande en muy poco tiempo."
+   ],
+   "answer": "La altísima tensión ioniza el aire, que pasa a conducir"
+  },
+  {
+   "id": "t4",
+   "group": "tb",
+   "label": "pág. 119 · Ej. 10",
+   "q": "Un circuito tiene 24 V y una intensidad de 0,5 A. ¿Cuál es la resistencia?",
+   "steps": [
+    "Fórmula: R = V / I.",
+    "R = 24 V / 0,5 A = 48 Ω."
+   ],
+   "answer": "R = 48 Ω"
+  },
+  {
+   "id": "t5",
+   "group": "tb",
+   "label": "pág. 119 · Ej. 11",
+   "q": "Una bombilla de 100 Ω tiene que llevar 1,2 A. ¿A qué tensión debe conectarse?",
+   "steps": [
+    "Fórmula: V = I × R.",
+    "V = 1,2 A × 100 Ω = 120 V."
+   ],
+   "answer": "V = 120 V"
+  },
+  {
+   "id": "t6",
+   "group": "tb",
+   "label": "pág. 119 · Ej. 12",
+   "q": "Una bombilla de 90 Ω se conecta a 4,5 V. ¿Qué intensidad circula?",
+   "steps": [
+    "Fórmula: I = V / R.",
+    "I = 4,5 V / 90 Ω = 0,05 A = 50 mA."
+   ],
+   "answer": "I = 0,05 A (50 mA)"
+  },
+  {
+   "id": "t7",
+   "group": "tb",
+   "label": "pág. 119 · Ej. 13",
+   "q": "Dos circuitos tienen la misma resistencia. El primero tiene el doble de intensidad que el segundo. ¿La tensión será la misma en el segundo circuito?",
+   "steps": [
+    "V = I × R. Si el primer circuito tiene intensidad 2I y el segundo I, con la misma R:",
+    "V1 = 2I × R y V2 = I × R, así que V2 = V1 / 2.",
+    "No: la tensión del segundo circuito es la mitad de la del primero."
+   ],
+   "answer": "No, es la mitad"
+  },
+  {
+   "id": "t8",
+   "group": "tb",
+   "label": "pág. 121 · Ej. 14",
+   "q": "En los circuitos con bombillas en serie, ¿qué bombillas se encienden?",
+   "steps": [
+    "Una bombilla se enciende solo si la corriente puede circular por un camino cerrado que la incluya.",
+    "Estos circuitos no tienen interruptor abierto ni cortes, así que todo el camino en serie está cerrado.",
+    "Respuesta: todas las bombillas se encienden."
+   ],
+   "answer": "Todas"
+  },
+  {
+   "id": "t9",
+   "group": "tb",
+   "label": "pág. 121 · Ej. 15",
+   "q": "Cada rama en serie del ejercicio 14 se conecta a una pila de 9 V. Calcula la intensidad y la tensión en cada resistencia.",
+   "steps": [
+    "Para cada rama: Rt = suma de las resistencias, I = 9 V / Rt, V de cada resistencia = I × R.",
+    "a) 10 + 5 = 15 Ω → I = 0,6 A; 6 V y 3 V.",
+    "b) 1 + 7 + 2 = 10 Ω → I = 0,9 A; 0,9 V, 6,3 V, 1,8 V.",
+    "c) 2 + 4 = 6 Ω → I = 1,5 A; 3 V y 6 V.",
+    "d) 4 + 4 = 8 Ω → I = 1,125 A; 4,5 V cada una.",
+    "e) 1 + 4 + 2 + 3 = 10 Ω → I = 0,9 A; 0,9, 3,6, 1,8, 2,7 V.",
+    "f) 3 + 4 + 5 = 12 Ω → I = 0,75 A; 2,25, 3, 3,75 V.",
+    "g) 3 + 4 + 5 + 6 = 18 Ω → I = 0,5 A; 1,5, 2, 2,5, 3 V."
+   ],
+   "answer": "Consulta la lista: cada rama suma 9 V"
+  },
+  {
+   "id": "t10",
+   "group": "tb",
+   "label": "pág. 123 · Ej. 16a",
+   "q": "Cuatro bombillas de 100 Ω están en un único camino con una pila de 10 V. Calcula la resistencia total, la intensidad y la tensión en cada bombilla.",
+   "steps": [
+    "Las cuatro están en serie: Rt = 4 × 100 = 400 Ω.",
+    "I = 10 V / 400 Ω = 0,025 A (25 mA).",
+    "V por bombilla = 0,025 A × 100 Ω = 2,5 V (comprobación: 4 × 2,5 = 10 V)."
+   ],
+   "answer": "Rt = 400 Ω; I = 25 mA; 2,5 V cada una"
+  },
+  {
+   "id": "t11",
+   "group": "tb",
+   "label": "pág. 123 · Ej. 16b",
+   "q": "Cinco bombillas de 100 Ω en serie con una pila de 10 V. Calcula la intensidad y la tensión en cada bombilla.",
+   "steps": [
+    "Rt = 5 × 100 = 500 Ω.",
+    "I = 10 / 500 = 0,02 A (20 mA).",
+    "V por bombilla = 0,02 × 100 = 2 V (comprobación: 5 × 2 = 10 V)."
+   ],
+   "answer": "I = 20 mA; 2 V cada una"
+  },
+  {
+   "id": "t12",
+   "group": "tb",
+   "label": "pág. 131 · Ej. 20",
+   "q": "¿Qué causa el efecto Joule en el transporte, y por qué usamos alta tensión?",
+   "steps": [
+    "La corriente que circula por la resistencia de los cables produce calor. Esa energía se pierde.",
+    "La potencia perdida en los cables es proporcional a I² × R, así que menos intensidad significa mucha menos pérdida.",
+    "Para la misma potencia, mayor tensión significa menor intensidad. Por eso se eleva la tensión antes de transportar la energía."
+   ],
+   "answer": "El efecto Joule pierde energía en forma de calor en los cables; la alta tensión reduce la intensidad y la pérdida"
+  },
+  {
+   "id": "t13",
+   "group": "tb",
+   "label": "pág. 133 · Ej. 25",
+   "q": "Un televisor es de 40 pulgadas. ¿Cuántos centímetros son? ¿Cuántos cm hay en una pulgada?",
+   "steps": [
+    "1 pulgada = 2,54 cm.",
+    "40 in × 2,54 cm/in = 101,6 cm."
+   ],
+   "answer": "101,6 cm (1 in = 2,54 cm)"
+  },
+  {
+   "id": "t14",
+   "group": "tb",
+   "label": "pág. 118 · Ej. 8",
+   "q": "Dibuja un circuito con una pila, un pulsador normalmente abierto (N.A.) y un zumbador.",
+   "steps": [
+    "Usa los símbolos: pila, pulsador N.A., zumbador.",
+    "Conéctalos en serie en un único bucle: pila + → pulsador → zumbador → pila −.",
+    "El zumbador suena solo mientras se pulsa el botón, porque el pulsador N.A. está abierto en reposo."
+   ],
+   "answer": "Bucle en serie: pila, pulsador N.A., zumbador"
+  }
+ ]
+}

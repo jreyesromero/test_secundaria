@@ -8,7 +8,7 @@
   :root{
     --bg:#f7f5f0; --surface:#ffffff; --ink:#1d1b18; --ink-soft:#6b655b;
     --line:#e3dfd5; --brand:#2f6f5e; --brand-ink:#ffffff; --chip:#ece8dd;
-    --warn:#b3261e; --ok:#2f6f5e; --formula:#f1efe8;
+    --warn:#b3261e; --formula:#f1efe8;
   }
   @media (prefers-color-scheme: dark){
     :root:not([data-theme="light"]){
@@ -24,10 +24,18 @@
   body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
   .wrap{max-width:900px;margin:0 auto;padding:20px 16px 56px}
   a{color:var(--brand)}
-  header.top{display:flex;flex-direction:column;gap:6px;margin-bottom:14px}
+  header.top{display:flex;flex-wrap:wrap;gap:10px 16px;align-items:flex-start;justify-content:space-between;margin-bottom:14px}
+  .head-text{display:flex;flex-direction:column;gap:6px;min-width:0}
   .back{font-size:14px;text-decoration:none;color:var(--ink-soft)}
   h1{font-size:clamp(26px,6vw,38px);margin:4px 0 0;font-family:"Space Grotesk",system-ui,sans-serif}
   .sub{color:var(--ink-soft);margin:0}
+
+  /* language switch */
+  .lang{display:inline-flex;border:1px solid var(--line);border-radius:999px;overflow:hidden;background:var(--surface);flex:0 0 auto}
+  .lang button{appearance:none;border:0;background:transparent;color:var(--ink);padding:8px 14px;font:inherit;font-size:14px;
+               font-weight:600;cursor:pointer;letter-spacing:.04em}
+  .lang button[aria-pressed="true"]{background:var(--brand);color:var(--brand-ink)}
+  .lang button:focus-visible{outline:2px solid var(--brand);outline-offset:-2px}
 
   /* tabs */
   .tabs{display:flex;gap:8px;overflow-x:auto;padding:6px 2px 10px;margin:8px -2px 18px;scrollbar-width:thin}
@@ -36,7 +44,7 @@
        display:inline-flex;gap:8px;align-items:center}
   .tab .n{font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:12px;opacity:.75}
   .tab[aria-selected="true"]{background:var(--brand);color:var(--brand-ink);border-color:var(--brand)}
-  .tab:focus-visible,.btn:focus-visible,.chip:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+  .tab:focus-visible,.btn:focus-visible,.chip:focus-visible,.solve:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
 
   .panel{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:22px 20px;
          box-shadow:0 1px 0 rgba(0,0,0,.03)}
@@ -49,8 +57,7 @@
          letter-spacing:.04em;text-transform:uppercase}
   .t-title{font-family:"Space Grotesk",system-ui,sans-serif;font-size:clamp(21px,4.5vw,27px);margin:2px 0 0}
   .t-pages{font-size:13px;color:var(--ink-soft);font-family:"IBM Plex Mono",ui-monospace,monospace}
-  .topic-body h2{display:none}
-  .topic-body h3{display:none}
+  .topic-body h2,.topic-body h3{display:none}
   .topic-body ul,.topic-body ol{padding-left:22px}
   .topic-body li{margin:6px 0}
   .topic-body p{margin:10px 0}
@@ -104,24 +111,62 @@
 <body>
 <main class="wrap">
   <header class="top">
-    <a class="back" href="../../">← All subjects</a>
-    <h1>Electricity</h1>
-    <p class="sub">Technology · 2º ESO · Unit 5 · 14 topics and the exercises with step-by-step solutions</p>
+    <div class="head-text">
+      <a class="back" id="backLink" href="../../">← All subjects</a>
+      <h1 id="pageTitle">Electricity</h1>
+      <p class="sub" id="pageSub">Technology · 2º ESO · Unit 5 · 14 topics and the exercises with step-by-step solutions</p>
+    </div>
+    <div class="lang" role="group" aria-label="Language / Idioma">
+      <button type="button" id="langEs" data-lang="es" aria-pressed="false">ES</button>
+      <button type="button" id="langEn" data-lang="en" aria-pressed="false">EN</button>
+    </div>
   </header>
 
   <nav class="tabs" id="tabs" role="tablist" aria-label="Topics and exercises"></nav>
 
   <section class="panel" id="panel" role="tabpanel" aria-live="polite">
-    <p class="msg" id="loading">Loading the content…</p>
+    <p class="msg" id="loading">Loading…</p>
   </section>
 </main>
 
 <script>
 (function(){
-  var TOPICS = [], EX = null;
+  var I18N = {
+    en: {
+      back: "← All subjects",
+      title: "Electricity",
+      sub: "Technology · 2º ESO · Unit 5 · 14 topics and the exercises with step-by-step solutions",
+      loading: "Loading…",
+      topicOf: function(n, total){ return "Topic " + n + " of " + total; },
+      prev: "← Previous", next: "Next →", toExercises: "Go to exercises →",
+      exTab: "Exercises", exTitle: "Exercises",
+      exIntro: "Try each exercise on paper first. Then press “Solve” to see how it is done step by step.",
+      all: "All", solve: "Solve", hide: "Hide solution", howTo: "How to solve it", answer: "Answer: ",
+      noEx: "No exercises in this group.",
+      loadErr: "The content could not be loaded. Open this page through a web server (for example, GitHub Pages or a local server), not by double-clicking the file."
+    },
+    es: {
+      back: "← Todas las asignaturas",
+      title: "Electricidad",
+      sub: "Tecnología · 2º ESO · Unidad 5 · 14 temas y los ejercicios con soluciones paso a paso",
+      loading: "Cargando…",
+      topicOf: function(n, total){ return "Tema " + n + " de " + total; },
+      prev: "← Anterior", next: "Siguiente →", toExercises: "Ir a los ejercicios →",
+      exTab: "Ejercicios", exTitle: "Ejercicios",
+      exIntro: "Intenta cada ejercicio en papel primero. Después pulsa «Resolver» para ver cómo se hace paso a paso.",
+      all: "Todos", solve: "Resolver", hide: "Ocultar solución", howTo: "Cómo se resuelve", answer: "Solución: ",
+      noEx: "No hay ejercicios en este grupo.",
+      loadErr: "No se ha podido cargar el contenido. Abre esta página desde un servidor web (por ejemplo, GitHub Pages o un servidor local), no haciendo doble clic en el archivo."
+    }
+  };
+
+  var DATA = { en: null, es: null };
   var tabsEl = document.getElementById('tabs');
   var panel = document.getElementById('panel');
-  var state = { tab: 'topic-1', filter: 'all' };
+  var state = { lang: 'en', tab: 'topic-1', filter: 'all' };
+
+  function T(){ return I18N[state.lang]; }
+  function D(){ return DATA[state.lang]; }
 
   function el(tag, cls, text){
     var n = document.createElement(tag);
@@ -130,9 +175,34 @@
     return n;
   }
 
+  function storedLang(){
+    try { var v = localStorage.getItem('electricidad-lang'); if (v === 'en' || v === 'es') return v; } catch(e){}
+    return null;
+  }
+  function saveLang(l){
+    try { localStorage.setItem('electricidad-lang', l); } catch(e){}
+  }
+  function initialLang(){
+    return storedLang() || ((navigator.language || 'en').toLowerCase().indexOf('es') === 0 ? 'es' : 'en');
+  }
+
+  function applyStatic(){
+    var t = T();
+    document.documentElement.lang = state.lang;
+    document.title = t.title + " · " + (state.lang === 'es' ? "Tecnología" : "Technology");
+    document.getElementById('backLink').textContent = t.back;
+    document.getElementById('pageTitle').textContent = t.title;
+    document.getElementById('pageSub').textContent = t.sub;
+    document.getElementById('loading').textContent = t.loading;
+    ['es','en'].forEach(function(l){
+      var b = document.getElementById(l === 'es' ? 'langEs' : 'langEn');
+      b.setAttribute('aria-pressed', String(state.lang === l));
+    });
+  }
+
   function allTabs(){
-    var list = TOPICS.map(function(t){ return { id: t.id, n: String(t.num), label: t.short }; });
-    list.push({ id: 'exercises', n: '✎', label: 'Exercises' });
+    var list = D().topics.map(function(t){ return { id: t.id, n: String(t.num), label: t.short }; });
+    list.push({ id: 'exercises', n: '✎', label: T().exTab });
     return list;
   }
 
@@ -143,13 +213,13 @@
       b.type = 'button';
       b.setAttribute('role', 'tab');
       b.id = 'tab-' + t.id;
-      b.setAttribute('aria-controls', 'panel');
       b.dataset.tab = t.id;
       b.appendChild(el('span', 'n', t.n));
       b.appendChild(document.createTextNode(t.label));
       b.addEventListener('click', function(){ go(t.id); });
       tabsEl.appendChild(b);
     });
+    markTabs();
   }
 
   function markTabs(){
@@ -169,16 +239,26 @@
     window.scrollTo({ top: 0, behavior: 'smooth' });
   }
 
+  function setLang(l){
+    if (l === state.lang) return;
+    state.lang = l;
+    saveLang(l);
+    applyStatic();
+    buildTabs();
+    render();
+  }
+
   function topicIndex(id){
-    for (var i = 0; i < TOPICS.length; i++) if (TOPICS[i].id === id) return i;
+    var topics = D().topics;
+    for (var i = 0; i < topics.length; i++) if (topics[i].id === id) return i;
     return -1;
   }
 
   function renderTopic(i){
-    var t = TOPICS[i];
+    var topics = D().topics, t = topics[i], tr = T();
     var head = el('div', 't-head');
     var left = el('div');
-    left.appendChild(el('div', 't-num', 'Topic ' + t.num + ' of ' + TOPICS.length));
+    left.appendChild(el('div', 't-num', tr.topicOf(t.num, topics.length)));
     left.appendChild(el('h2', 't-title', t.title));
     head.appendChild(left);
     head.appendChild(el('div', 't-pages', t.pages));
@@ -189,15 +269,15 @@
     panel.appendChild(body);
 
     var pager = el('div', 'pager');
-    var prev = el('button', 'btn', '← Previous');
+    var prev = el('button', 'btn', tr.prev);
     prev.type = 'button';
-    var next = el('button', 'btn btn-primary', 'Next →');
+    var next = el('button', 'btn btn-primary', tr.next);
     next.type = 'button';
-    var prevId = i > 0 ? TOPICS[i-1].id : null;
-    var nextId = i < TOPICS.length - 1 ? TOPICS[i+1].id : 'exercises';
+    var prevId = i > 0 ? topics[i-1].id : null;
+    var nextId = i < topics.length - 1 ? topics[i+1].id : 'exercises';
     prev.disabled = prevId === null;
     prev.addEventListener('click', function(){ if (prevId) go(prevId); });
-    next.textContent = nextId === 'exercises' ? 'Go to exercises →' : 'Next →';
+    if (nextId === 'exercises') next.textContent = tr.toExercises;
     next.addEventListener('click', function(){ go(nextId); });
     pager.appendChild(prev);
     pager.appendChild(next);
@@ -205,13 +285,14 @@
   }
 
   function renderExercises(){
+    var tr = T(), ex = D().ex;
     panel.textContent = '';
-    if (!EX) { panel.appendChild(el('p', 'msg err', 'Exercises could not be loaded.')); return; }
-    panel.appendChild(el('h2', 't-title', 'Exercises'));
-    panel.appendChild(el('p', 'ex-intro', 'Try each exercise on paper first. Then press “Solve” to see how it is done step by step.'));
+    if (!ex) { panel.appendChild(el('p', 'msg err', tr.loadErr)); return; }
+    panel.appendChild(el('h2', 't-title', tr.exTitle));
+    panel.appendChild(el('p', 'ex-intro', tr.exIntro));
 
-    var groups = EX.groups, filters = el('div', 'filters');
-    var options = [['all', 'All']].concat(Object.keys(groups).map(function(k){ return [k, groups[k]]; }));
+    var groups = ex.groups, filters = el('div', 'filters');
+    var options = [['all', tr.all]].concat(Object.keys(groups).map(function(k){ return [k, groups[k]]; }));
     options.forEach(function(o){
       var c = el('button', 'chip', o[1]);
       c.type = 'button';
@@ -222,7 +303,7 @@
     panel.appendChild(filters);
 
     var lastGroup = null, shown = 0;
-    EX.exercises.forEach(function(x){
+    ex.exercises.forEach(function(x){
       if (state.filter !== 'all' && x.group !== state.filter) return;
       if (x.group !== lastGroup){
         panel.appendChild(el('div', 'ex-group', groups[x.group]));
@@ -231,14 +312,15 @@
       panel.appendChild(exerciseCard(x));
       shown++;
     });
-    if (!shown) panel.appendChild(el('p', 'empty', 'No exercises in this group.'));
+    if (!shown) panel.appendChild(el('p', 'empty', tr.noEx));
   }
 
   function exerciseCard(x){
+    var tr = T();
     var card = el('article', 'ex');
     var top = el('div', 'ex-top');
     top.appendChild(el('span', 'ex-label', x.label));
-    var btn = el('button', 'btn solve', 'Solve');
+    var btn = el('button', 'btn solve', tr.solve);
     btn.type = 'button';
     btn.setAttribute('aria-expanded', 'false');
     top.appendChild(btn);
@@ -246,11 +328,11 @@
     card.appendChild(el('p', 'ex-q', x.q));
 
     var sol = el('div', 'solution hidden');
-    sol.appendChild(el('h4', null, 'How to solve it'));
+    sol.appendChild(el('h4', null, tr.howTo));
     var ol = el('ol');
     x.steps.forEach(function(s){ ol.appendChild(el('li', null, s)); });
     sol.appendChild(ol);
-    var ans = el('p', 'answer', 'Answer: ');
+    var ans = el('p', 'answer', tr.answer);
     ans.appendChild(el('span', null, x.answer));
     sol.appendChild(ans);
     card.appendChild(sol);
@@ -258,7 +340,7 @@
     btn.addEventListener('click', function(){
       var open = sol.classList.toggle('hidden') === false;
       btn.setAttribute('aria-expanded', String(open));
-      btn.textContent = open ? 'Hide solution' : 'Solve';
+      btn.textContent = open ? T().hide : T().solve;
     });
     return card;
   }
@@ -266,33 +348,43 @@
   function render(){
     if (state.tab === 'exercises') { renderExercises(); return; }
     var i = topicIndex(state.tab);
-    if (i < 0) { state.tab = TOPICS.length ? TOPICS[0].id : 'exercises'; markTabs(); i = topicIndex(state.tab); }
-    if (i >= 0) renderTopic(i); else renderExercises();
+    if (i < 0) { state.tab = D().topics[0].id; markTabs(); i = 0; }
+    renderTopic(i);
   }
 
   function fail(){
     panel.textContent = '';
-    panel.appendChild(el('p', 'msg err',
-      'The content could not be loaded. Open this page through a web server (for example, GitHub Pages or a local server), not by double-clicking the file.'));
+    panel.appendChild(el('p', 'msg err', I18N.en.loadErr + ' / ' + I18N.es.loadErr));
+  }
+
+  function getJSON(f){
+    return fetch(f, { cache: 'no-cache' }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); });
   }
 
   Promise.all([
-    fetch('topics.json', { cache: 'no-cache' }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); }),
-    fetch('exercises.json', { cache: 'no-cache' }).then(function(r){ if (!r.ok) throw new Error(r.status); return r.json(); })
-  ]).then(function(res){
-    TOPICS = res[0];
-    EX = res[1];
-    buildTabs();
+    getJSON('topics.json'), getJSON('exercises.json'),
+    getJSON('topics.es.json'), getJSON('exercises.es.json')
+  ]).then(function(r){
+    DATA.en = { topics: r[0], ex: r[1] };
+    DATA.es = { topics: r[2], ex: r[3] };
+
+    document.getElementById('langEs').addEventListener('click', function(){ setLang('es'); });
+    document.getElementById('langEn').addEventListener('click', function(){ setLang('en'); });
+
+    state.lang = initialLang();
     var fromHash = (location.hash || '').slice(1);
-    var valid = fromHash === 'exercises' || topicIndex(fromHash) >= 0;
-    state.tab = valid ? fromHash : TOPICS[0].id;
-    markTabs();
+    var validHash = fromHash === 'exercises' || (DATA.en.topics.some(function(t){ return t.id === fromHash; }));
+    state.tab = validHash ? fromHash : 'topic-1';
+
+    applyStatic();
+    buildTabs();
     render();
   }).catch(fail);
 
   window.addEventListener('hashchange', function(){
     var h = (location.hash || '').slice(1);
-    if (h && h !== state.tab && (h === 'exercises' || topicIndex(h) >= 0)) go(h, true);
+    if (!DATA.en || !h || h === state.tab) return;
+    if (h === 'exercises' || topicIndex(h) >= 0) go(h, true);
   });
 })();
 </script>

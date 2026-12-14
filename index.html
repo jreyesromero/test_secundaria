@@ -187,18 +187,6 @@
           </a>
         </div>
       </div>
-      <div class="subject">
-        <div class="subject-head"><div class="subject-ico">⚡</div>
-          <div class="subject-name">Technology · Electricity</div><div class="subject-lang">en</div></div>
-        <div class="unit-grid">
-          <a class="unit-card" href="tecnologia/electricidad/" style="text-decoration:none;color:inherit">
-            <span class="unit-num">Unit 5</span>
-            <span class="unit-info"><span class="unit-title">Electricity</span>
-              <span class="unit-meta">14 topics with diagrams, plus exercises with step-by-step solutions</span></span>
-            <span class="unit-go">›</span>
-          </a>
-        </div>
-      </div>
       <p class="note" id="homeNote"></p>
     </section>
 
@@ -317,12 +305,14 @@
                (sub.lang?'<div class="subject-lang">'+esc(sub.lang)+'</div>':'')+'</div>';
       var grid=document.createElement("div"); grid.className="unit-grid";
       (sub.units||[]).forEach(function(u){
-        var card=document.createElement("button"); card.className="unit-card"; card.type="button";
+        var card=document.createElement(u.href?"a":"button"); card.className="unit-card";
+        if(u.href){ card.href=u.href; card.style.textDecoration="none"; card.style.color="inherit"; }
+        else { card.type="button"; }
         card.innerHTML='<span class="unit-num">'+esc(u.unit||u.id)+'</span>'+
           '<span class="unit-info"><span class="unit-title">'+esc(u.title)+'</span>'+
-          '<span class="unit-meta">'+(u.count?u.count+" questions":"")+'</span></span>'+
+          '<span class="unit-meta">'+esc(u.meta||(u.count?u.count+" questions":""))+'</span></span>'+
           '<span class="unit-go">›</span>';
-        card.addEventListener("click",function(){openUnit(u.file);});
+        if(!u.href) card.addEventListener("click",function(){openUnit(u.file);});
         grid.appendChild(card);
       });
       block.innerHTML=head; block.appendChild(grid); host.appendChild(block);

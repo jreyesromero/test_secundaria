@@ -14,6 +14,13 @@
           "title": "The workshop, the environment and safety",
           "file": "data/tecnologia/unit-01.json",
           "count": 25
+        },
+        {
+          "id": "electricidad",
+          "unit": "Unit 5",
+          "title": "Electricity",
+          "href": "tecnologia/electricidad/",
+          "meta": "14 topics with diagrams, plus exercises with step-by-step solutions"
         }
       ]
     },

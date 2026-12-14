@@ -51,12 +51,18 @@ topics can be added **without changing the code**.
       "icon": "🛠️",
       "units": [
         { "id": "unit-01", "unit": "Unit 1", "title": "…",
-          "file": "data/tecnologia/unit-01.json", "count": 25 }
+          "file": "data/tecnologia/unit-01.json", "count": 25 },
+        { "id": "electricidad", "unit": "Unit 5", "title": "…",
+          "href": "tecnologia/electricidad/", "meta": "Short description" }
       ]
     }
   ]
 }
 ```
+
+A unit is either a **quiz** (`file` + `count`, opens the quiz engine) or a **link**
+(`href`, opens another page on the site, such as a study page with its own folder).
+`meta` is optional and replaces the question count on the card.
 
 ## Schema — a unit file `data/<subjectId>/<unitId>.json`
 

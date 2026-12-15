@@ -5,6 +5,21 @@
   "ws3": "Worksheet 3 · Parallel circuits",
   "tb": "Textbook · Unit 5"
  },
+ "intros": {
+  "ws1": {
+   "title": "Theory before you start: voltage, charge and energy",
+   "text": [
+    "Voltage (V) is the energy a generator gives to each unit of charge: V = E / Q (textbook, p. 113). Charge is measured in coulombs (C) and energy in joules (J), so 1 V = 1 J / 1 C.",
+    "All three formulas come from that same definition. To choose one, write down the quantity you need and use the formula that isolates it. Then check the units: J ÷ C = V."
+   ],
+   "formulas": [
+    "V = W / Q  →  energy and charge known, find the voltage",
+    "W = V × Q  →  voltage and charge known, find the energy",
+    "Q = W / V  →  energy and voltage known, find the charge"
+   ],
+   "note": "Current is the charge that passes per second: I = Q / t, so Q = I × t (textbook, p. 114). Use it for the Current exercises."
+  }
+ },
  "exercises": [
   {
    "id": "a1",
@@ -12,7 +27,8 @@
    "label": "Voltage 1",
    "q": "A charge of Q = 2 C moves through a potential difference and gains W = 30 J of energy. What is the voltage V?",
    "steps": [
-    "Formula: V = W / Q (1 V = 1 J per 1 C).",
+    "Theory (textbook p. 113): voltage is the energy given to each unit of charge, V = E / Q. A generator that gives 1 J to 1 C of charge produces 1 V, so 1 V = 1 J / 1 C.",
+    "Formula: V = W / Q.",
     "V = 30 J / 2 C = 15 V."
    ],
    "answer": "V = 15 V"

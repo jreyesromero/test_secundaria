@@ -5,6 +5,21 @@
   "ws3": "Hoja 3 · Circuitos en paralelo",
   "tb": "Libro de texto · Unidad 5"
  },
+ "intros": {
+  "ws1": {
+   "title": "Teoría antes de empezar: voltaje, carga y energía",
+   "text": [
+    "El voltaje (V) es la energía que un generador da a cada unidad de carga: V = E / Q (libro, p. 113). La carga se mide en culombios (C) y la energía en julios (J), así que 1 V = 1 J / 1 C.",
+    "Las tres fórmulas salen de esa misma definición. Para elegir una, escribe qué magnitud necesitas y usa la fórmula que la deja sola. Después comprueba las unidades: J ÷ C = V."
+   ],
+   "formulas": [
+    "V = W / Q  →  conoces energía y carga, buscas el voltaje",
+    "W = V × Q  →  conoces voltaje y carga, buscas la energía",
+    "Q = W / V  →  conoces energía y voltaje, buscas la carga"
+   ],
+   "note": "La intensidad es la carga que pasa por segundo: I = Q / t, así que Q = I × t (libro, p. 114). Úsala en los ejercicios de intensidad."
+  }
+ },
  "exercises": [
   {
    "id": "a1",
@@ -12,7 +27,8 @@
    "label": "Voltaje 1",
    "q": "Una carga de Q = 2 C se mueve por una diferencia de potencial y gana W = 30 J de energía. ¿Cuál es la tensión V?",
    "steps": [
-    "Fórmula: V = W / Q (1 V = 1 J por cada 1 C).",
+    "Teoría (libro, p. 113): el voltaje es la energía que se da a cada unidad de carga, V = E / Q. Un generador que da 1 J a 1 C de carga produce 1 V, es decir, 1 V = 1 J / 1 C.",
+    "Fórmula: V = W / Q.",
     "V = 30 J / 2 C = 15 V."
    ],
    "answer": "V = 15 V"

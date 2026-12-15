@@ -98,6 +98,11 @@
   .answer{margin:12px 0 0;font-weight:600;font-size:16px}
   .answer span{color:var(--brand)}
   .empty{color:var(--ink-soft)}
+  .theory{margin:6px 0 16px;padding:14px 16px 12px;border-radius:14px;background:var(--formula);border-left:4px solid var(--brand)}
+  .theory h4{margin:0 0 8px;font-size:13px;text-transform:uppercase;letter-spacing:.05em;color:var(--brand);font-family:"IBM Plex Mono",ui-monospace,monospace}
+  .theory-text{margin:6px 0;font-size:15px}
+  .theory ul{margin:8px 0;padding-left:20px;font-family:"IBM Plex Mono",ui-monospace,monospace;font-size:14.5px}
+  .theory li{margin:4px 0}
 
   .msg{padding:16px;border:1px solid var(--line);border-radius:12px;color:var(--ink-soft);background:var(--surface)}
   .err{color:var(--warn)}
@@ -307,12 +312,26 @@
       if (state.filter !== 'all' && x.group !== state.filter) return;
       if (x.group !== lastGroup){
         panel.appendChild(el('div', 'ex-group', groups[x.group]));
+        if (ex.intros && ex.intros[x.group]) panel.appendChild(theoryBlock(ex.intros[x.group]));
         lastGroup = x.group;
       }
       panel.appendChild(exerciseCard(x));
       shown++;
     });
     if (!shown) panel.appendChild(el('p', 'empty', tr.noEx));
+  }
+
+  function theoryBlock(t){
+    var box = el('div', 'theory');
+    box.appendChild(el('h4', null, t.title));
+    (t.text || []).forEach(function(p){ box.appendChild(el('p', 'theory-text', p)); });
+    if (t.formulas && t.formulas.length){
+      var ul = el('ul');
+      t.formulas.forEach(function(f){ ul.appendChild(el('li', null, f)); });
+      box.appendChild(ul);
+    }
+    if (t.note) box.appendChild(el('p', 'theory-text', t.note));
+    return box;
   }
 
   function exerciseCard(x){

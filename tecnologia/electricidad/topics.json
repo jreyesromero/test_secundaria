@@ -21,7 +21,7 @@
   "short": "Conductors",
   "title": "Conductors, insulators, current",
   "pages": "p. 114",
-  "html": "<p><img src=\"img/p114_conductores.jpg\" alt=\"Page 114: conductors and insulators\" /></p>\n<p><img src=\"img/diag03_conductors.svg\" alt=\"Example diagram: copper lets current flow, plastic does not\" /></p>\n<ul>\n<li><strong>Conductors</strong> (metals): low resistance. <strong>Insulators</strong> (paper, plastic, glass, ceramic): high resistance. <strong>Semiconductors</strong> (silicon, germanium): depends on conditions; used in diodes and transistors.</li>\n<li><strong>Electric current</strong> = charge per unit time: I = Q / t. Unit: ampere (A), named after Ampère. Measured with an ammeter (galvanometer in the book).</li>\n</ul>"
+  "html": "<p><img src=\"img/p114_conductores.jpg\" alt=\"Page 114: conductors and insulators\" /></p>\n<p><img src=\"img/diag03_conductors.svg\" alt=\"Example diagram: copper lets current flow, plastic does not\" /></p>\n<ul>\n<li><strong>Conductors</strong> (metals): low resistance. <strong>Insulators</strong> (paper, plastic, glass, ceramic): high resistance. <strong>Semiconductors</strong> (silicon, germanium): depends on conditions; used in diodes and transistors.</li>\n<li><strong>Electric current</strong> = charge per unit time: I = Q / t. Unit: ampere (A), named after Ampère. Measured with an ammeter (galvanometer in the book).</li>\n</ul>\n<h4>Example</h4>\n<p>A charge of <strong>60 C</strong> flows through a wire in <strong>10 s</strong>. What is the current?</p>\n<p>I = Q / t = 60 C / 10 s = <strong>6 A</strong>. Every second, 6 coulombs pass through the wire.</p>"
  },
  {
   "id": "topic-4",

@@ -21,7 +21,7 @@
   "short": "Conductores",
   "title": "Conductores, aislantes e intensidad",
   "pages": "p. 114",
-  "html": "<p><img src=\"img/p114_conductores.jpg\" alt=\"Página 114: conductores y aislantes\" /></p>\n<p><img src=\"img/diag03_conductors.svg\" alt=\"Diagrama de ejemplo: el cobre deja pasar la corriente, el plástico no\" /></p>\n<ul>\n<li><strong>Conductores</strong> (metales): baja resistencia. <strong>Aislantes</strong> (papel, plástico, vidrio, cerámica): alta resistencia. <strong>Semiconductores</strong> (silicio, germanio): dependen de las condiciones; se usan en diodos y transistores.</li>\n<li><strong>Intensidad de corriente</strong> = carga que pasa por unidad de tiempo: I = Q / t. Unidad: amperio (A), en honor a Ampère. Se mide con un amperímetro (galvanómetro en el libro).</li>\n</ul>"
+  "html": "<p><img src=\"img/p114_conductores.jpg\" alt=\"Página 114: conductores y aislantes\" /></p>\n<p><img src=\"img/diag03_conductors.svg\" alt=\"Diagrama de ejemplo: el cobre deja pasar la corriente, el plástico no\" /></p>\n<ul>\n<li><strong>Conductores</strong> (metales): baja resistencia. <strong>Aislantes</strong> (papel, plástico, vidrio, cerámica): alta resistencia. <strong>Semiconductores</strong> (silicio, germanio): dependen de las condiciones; se usan en diodos y transistores.</li>\n<li><strong>Intensidad de corriente</strong> = carga que pasa por unidad de tiempo: I = Q / t. Unidad: amperio (A), en honor a Ampère. Se mide con un amperímetro (galvanómetro en el libro).</li>\n</ul>\n<h4>Ejemplo</h4>\n<p>Por un cable pasan <strong>60 C</strong> en <strong>10 s</strong>. ¿Cuál es la intensidad?</p>\n<p>I = Q / t = 60 C / 10 s = <strong>6 A</strong>. Cada segundo pasan 6 culombios por el cable.</p>"
  },
  {
   "id": "topic-4",

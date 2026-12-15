@@ -110,5 +110,13 @@
   "title": "Electricity in everyday life and the energy-saving project",
   "pages": "pp. 110–111",
   "html": "<p><img src=\"img/p110_electricidad.jpg\" alt=\"Page 110: electricity in everyday life\" /></p>\n<p><img src=\"img/diag14_hub.svg\" alt=\"Example diagram: electricity converted into light, heat, movement and sound\" /></p>\n<ul>\n<li>Electricity is easy to generate, convert and transport, but hard to store in large amounts.</li>\n<li>Project (p. 111): calculate how much money a LED bulb saves compared with an old bulb (watts, hours, days, price of kWh), then write a letter with recommendations to the school head.</li>\n</ul>\n<hr />"
- }
+ },
+  {
+    "id": "topic-15",
+    "num": 15,
+    "short": "Formulas",
+    "title": "Formulas summary",
+    "pages": "Review",
+    "html": "<h4>Formulas for the exercises</h4>\n<p>Write the formula you need, put in the values with their units, and check the units at the end.</p>\n<h4>1. Voltage, energy and charge</h4>\n<ul>\n<li><strong>V = W / Q</strong>: voltage. Example: W = 30 J, Q = 2 C → V = 30 / 2 = <strong>15 V</strong></li>\n<li><strong>W = V × Q</strong>: energy. Example: V = 12 V, Q = 3 C → W = 12 × 3 = <strong>36 J</strong></li>\n<li><strong>Q = W / V</strong>: charge. Example: W = 60 J, V = 20 V → Q = 60 / 20 = <strong>3 C</strong></li>\n</ul>\n<h4>2. Current</h4>\n<ul>\n<li><strong>I = Q / t</strong>: current. Example: Q = 10 C in t = 2 s → I = 10 / 2 = <strong>5 A</strong></li>\n<li><strong>Q = I × t</strong>: charge. Example: I = 4 A for t = 120 s → Q = 4 × 120 = <strong>480 C</strong></li>\n</ul>\n<h4>3. Ohm's law</h4>\n<ul>\n<li><strong>V = I × R</strong>: voltage. Example: I = 2 A, R = 8 Ω → V = 2 × 8 = <strong>16 V</strong></li>\n<li><strong>I = V / R</strong>: current. Example: V = 24 V, R = 12 Ω → I = 24 / 12 = <strong>2 A</strong></li>\n<li><strong>R = V / I</strong>: resistance. Example: V = 40 V, I = 5 A → R = 40 / 5 = <strong>8 Ω</strong></li>\n</ul>\n<h4>4. Series circuits</h4>\n<ul>\n<li><strong>Rt = R1 + R2 + …</strong>. Example: 3 Ω + 7 Ω = <strong>10 Ω</strong></li>\n<li><strong>The current is the same everywhere</strong>, and <strong>V_battery = V1 + V2 + …</strong></li>\n</ul>\n<h4>5. Parallel circuits</h4>\n<ul>\n<li><strong>1/Rt = 1/R1 + 1/R2 + …</strong>. Example: 1/Rt = 1/6 + 1/6 = 2/6 → Rt = <strong>3 Ω</strong></li>\n<li>Only two resistors: <strong>Rt = (R1 · R2) / (R1 + R2)</strong>. Example: (3 · 6) / (3 + 6) = <strong>2 Ω</strong></li>\n<li><strong>The voltage is the same in every branch</strong>, and <strong>I_total = I1 + I2 + …</strong></li>\n</ul>\n<h4>Quick check</h4>\n<p>Series: the total resistance is bigger than each resistor. Parallel: the total is smaller than the smallest resistor. Units: J ÷ C = V, V ÷ Ω = A, C ÷ s = A.</p>"
+  }
 ]

@@ -110,5 +110,13 @@
   "title": "La electricidad en la vida cotidiana y el proyecto de ahorro",
   "pages": "págs. 110–111",
   "html": "<p><img src=\"img/p110_electricidad.jpg\" alt=\"Página 110: la electricidad en la vida cotidiana\" /></p>\n<p><img src=\"img/diag14_hub.svg\" alt=\"Diagrama de ejemplo: la electricidad se convierte en luz, calor, movimiento y sonido\" /></p>\n<ul>\n<li>La electricidad es fácil de generar, transformar y transportar, pero difícil de almacenar en grandes cantidades.</li>\n<li>Proyecto (p. 111): calcula cuánto dinero ahorraría una bombilla LED frente a una antigua (vatios, horas, días, precio del kWh) y escribe una carta con recomendaciones para el director del centro.</li>\n</ul>"
- }
+ },
+  {
+    "id": "topic-15",
+    "num": 15,
+    "short": "Fórmulas",
+    "title": "Resumen de fórmulas",
+    "pages": "Repaso",
+    "html": "<h4>Fórmulas para los ejercicios</h4>\n<p>Escribe la fórmula que necesitas, pon los valores con sus unidades y comprueba las unidades al final.</p>\n<h4>1. Tensión, energía y carga</h4>\n<ul>\n<li><strong>V = W / Q</strong>: tensión. Ejemplo: W = 30 J, Q = 2 C → V = 30 / 2 = <strong>15 V</strong></li>\n<li><strong>W = V × Q</strong>: energía. Ejemplo: V = 12 V, Q = 3 C → W = 12 × 3 = <strong>36 J</strong></li>\n<li><strong>Q = W / V</strong>: carga. Ejemplo: W = 60 J, V = 20 V → Q = 60 / 20 = <strong>3 C</strong></li>\n</ul>\n<h4>2. Intensidad</h4>\n<ul>\n<li><strong>I = Q / t</strong>: intensidad. Ejemplo: Q = 10 C en t = 2 s → I = 10 / 2 = <strong>5 A</strong></li>\n<li><strong>Q = I × t</strong>: carga. Ejemplo: I = 4 A durante t = 120 s → Q = 4 × 120 = <strong>480 C</strong></li>\n</ul>\n<h4>3. Ley de Ohm</h4>\n<ul>\n<li><strong>V = I × R</strong>: tensión. Ejemplo: I = 2 A, R = 8 Ω → V = 2 × 8 = <strong>16 V</strong></li>\n<li><strong>I = V / R</strong>: intensidad. Ejemplo: V = 24 V, R = 12 Ω → I = 24 / 12 = <strong>2 A</strong></li>\n<li><strong>R = V / I</strong>: resistencia. Ejemplo: V = 40 V, I = 5 A → R = 40 / 5 = <strong>8 Ω</strong></li>\n</ul>\n<h4>4. Circuitos en serie</h4>\n<ul>\n<li><strong>Rt = R1 + R2 + …</strong>. Ejemplo: 3 Ω + 7 Ω = <strong>10 Ω</strong></li>\n<li><strong>La intensidad es la misma en todo el circuito</strong>, y <strong>V_pila = V1 + V2 + …</strong></li>\n</ul>\n<h4>5. Circuitos en paralelo</h4>\n<ul>\n<li><strong>1/Rt = 1/R1 + 1/R2 + …</strong>. Ejemplo: 1/Rt = 1/6 + 1/6 = 2/6 → Rt = <strong>3 Ω</strong></li>\n<li>Solo dos resistencias: <strong>Rt = (R1 · R2) / (R1 + R2)</strong>. Ejemplo: (3 · 6) / (3 + 6) = <strong>2 Ω</strong></li>\n<li><strong>La tensión es la misma en cada rama</strong>, y <strong>I_total = I1 + I2 + …</strong></li>\n</ul>\n<h4>Comprobación rápida</h4>\n<p>En serie: la resistencia total es mayor que cada resistencia. En paralelo: la total es menor que la más pequeña. Unidades: J ÷ C = V, V ÷ Ω = A, C ÷ s = A.</p>"
+  }
 ]

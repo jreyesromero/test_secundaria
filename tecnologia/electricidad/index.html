@@ -198,7 +198,8 @@
     document.getElementById('backLink').textContent = t.back;
     document.getElementById('pageTitle').textContent = t.title;
     document.getElementById('pageSub').textContent = t.sub;
-    document.getElementById('loading').textContent = t.loading;
+    var loadingEl = document.getElementById('loading');
+    if (loadingEl) loadingEl.textContent = t.loading;
     ['es','en'].forEach(function(l){
       var b = document.getElementById(l === 'es' ? 'langEs' : 'langEn');
       b.setAttribute('aria-pressed', String(state.lang === l));

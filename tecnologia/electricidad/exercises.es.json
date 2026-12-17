@@ -52,6 +52,17 @@
     "**I = I1 = I2 = …**  →  la intensidad es la misma en todas partes",
     "**V_pila = V1 + V2 + …**  →  la tensión se reparte; cada parte es V = I × R"
    ]
+  },
+  "ws3": {
+   "title": "Teoría antes de empezar: circuitos en paralelo",
+   "text": [
+    "En paralelo hay varios caminos entre los mismos dos puntos, así que la corriente se reparte. La tensión es la misma en cada rama."
+   ],
+   "formulas": [
+    "**1 / Rt = 1/R1 + 1/R2 + …**  →  suma los inversos y luego invierte el resultado",
+    "**Rt = (R1 · R2) / (R1 + R2)**  →  solo para dos resistencias",
+    "**I = V / R**  →  intensidad en cada rama; **I_total = I1 + I2 + …**"
+   ]
   }
  },
  "exercises": [

@@ -52,6 +52,17 @@
     "**I = I1 = I2 = …**  →  the current is the same everywhere",
     "**V_battery = V1 + V2 + …**  →  the voltage is shared; each part is V = I × R"
    ]
+  },
+  "ws3": {
+   "title": "Theory before you start: parallel circuits",
+   "text": [
+    "In parallel there are several paths between the same two points, so the current splits. The voltage is the same in every branch."
+   ],
+   "formulas": [
+    "**1 / Rt = 1/R1 + 1/R2 + …**  →  add the inverses, then invert the result",
+    "**Rt = (R1 · R2) / (R1 + R2)**  →  only for two resistors",
+    "**I = V / R**  →  current in each branch; **I_total = I1 + I2 + …**"
+   ]
   }
  },
  "exercises": [

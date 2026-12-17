@@ -13,9 +13,9 @@
     "Las tres fórmulas salen de esa misma definición. Para elegir una, escribe qué magnitud necesitas y usa la fórmula que la deja sola. Después comprueba las unidades: J ÷ C = V."
    ],
    "formulas": [
-    "V = W / Q  →  conoces energía y carga, buscas el voltaje",
-    "W = V × Q  →  conoces voltaje y carga, buscas la energía",
-    "Q = W / V  →  conoces energía y voltaje, buscas la carga"
+    "V = E / Q  →  conoces energía y carga, buscas el voltaje",
+    "E = V × Q  →  conoces voltaje y carga, buscas la energía",
+    "Q = E / V  →  conoces energía y voltaje, buscas la carga"
    ],
    "note": "La intensidad es la carga que pasa por segundo: I = Q / t, así que Q = I × t (libro, p. 114). Úsala en los ejercicios de intensidad."
   }
@@ -25,10 +25,10 @@
    "id": "a1",
    "group": "ws1",
    "label": "Voltaje 1",
-   "q": "Una carga de Q = 2 C se mueve por una diferencia de potencial y gana W = 30 J de energía. ¿Cuál es la tensión V?",
+   "q": "Una carga de Q = 2 C se mueve por una diferencia de potencial y gana E = 30 J de energía. ¿Cuál es la tensión V?",
    "steps": [
     "Teoría (libro, p. 113): el voltaje es la energía que se da a cada unidad de carga, V = E / Q. Un generador que da 1 J a 1 C de carga produce 1 V, es decir, 1 V = 1 J / 1 C.",
-    "Fórmula: V = W / Q.",
+    "Fórmula: V = E / Q.",
     "V = 30 J / 2 C = 15 V."
    ],
    "answer": "V = 15 V"
@@ -37,20 +37,20 @@
    "id": "a2",
    "group": "ws1",
    "label": "Voltaje 2",
-   "q": "Una diferencia de potencial de V = 12 V mueve Q = 3 C de carga. ¿Cuánta energía W se transfiere?",
+   "q": "Una diferencia de potencial de V = 12 V mueve Q = 3 C de carga. ¿Cuánta energía E se transfiere?",
    "steps": [
-    "Fórmula: W = V × Q.",
-    "W = 12 V × 3 C = 36 J."
+    "Fórmula: E = V × Q.",
+    "E = 12 V × 3 C = 36 J."
    ],
-   "answer": "W = 36 J"
+   "answer": "E = 36 J"
   },
   {
    "id": "a3",
    "group": "ws1",
    "label": "Voltaje 3",
-   "q": "Una bombilla consume W = 60 J con una pila de V = 20 V. ¿Cuánta carga Q pasa por la bombilla?",
+   "q": "Una bombilla consume E = 60 J con una pila de V = 20 V. ¿Cuánta carga Q pasa por la bombilla?",
    "steps": [
-    "Fórmula: Q = W / V.",
+    "Fórmula: Q = E / V.",
     "Q = 60 J / 20 V = 3 C."
    ],
    "answer": "Q = 3 C"

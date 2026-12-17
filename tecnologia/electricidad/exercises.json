@@ -13,9 +13,9 @@
     "All three formulas come from that same definition. To choose one, write down the quantity you need and use the formula that isolates it. Then check the units: J ÷ C = V."
    ],
    "formulas": [
-    "V = W / Q  →  energy and charge known, find the voltage",
-    "W = V × Q  →  voltage and charge known, find the energy",
-    "Q = W / V  →  energy and voltage known, find the charge"
+    "V = E / Q  →  energy and charge known, find the voltage",
+    "E = V × Q  →  voltage and charge known, find the energy",
+    "Q = E / V  →  energy and voltage known, find the charge"
    ],
    "note": "Current is the charge that passes per second: I = Q / t, so Q = I × t (textbook, p. 114). Use it for the Current exercises."
   }
@@ -25,10 +25,10 @@
    "id": "a1",
    "group": "ws1",
    "label": "Voltage 1",
-   "q": "A charge of Q = 2 C moves through a potential difference and gains W = 30 J of energy. What is the voltage V?",
+   "q": "A charge of Q = 2 C moves through a potential difference and gains E = 30 J of energy. What is the voltage V?",
    "steps": [
     "Theory (textbook p. 113): voltage is the energy given to each unit of charge, V = E / Q. A generator that gives 1 J to 1 C of charge produces 1 V, so 1 V = 1 J / 1 C.",
-    "Formula: V = W / Q.",
+    "Formula: V = E / Q.",
     "V = 30 J / 2 C = 15 V."
    ],
    "answer": "V = 15 V"
@@ -37,20 +37,20 @@
    "id": "a2",
    "group": "ws1",
    "label": "Voltage 2",
-   "q": "A potential difference of V = 12 V moves Q = 3 C of charge. How much energy W is transferred?",
+   "q": "A potential difference of V = 12 V moves Q = 3 C of charge. How much energy E is transferred?",
    "steps": [
-    "Formula: W = V × Q.",
-    "W = 12 V × 3 C = 36 J."
+    "Formula: E = V × Q.",
+    "E = 12 V × 3 C = 36 J."
    ],
-   "answer": "W = 36 J"
+   "answer": "E = 36 J"
   },
   {
    "id": "a3",
    "group": "ws1",
    "label": "Voltage 3",
-   "q": "A light bulb uses W = 60 J with a V = 20 V battery. How much charge Q flows through the bulb?",
+   "q": "A light bulb uses E = 60 J with a V = 20 V battery. How much charge Q flows through the bulb?",
    "steps": [
-    "Formula: Q = W / V.",
+    "Formula: Q = E / V.",
     "Q = 60 J / 20 V = 3 C."
    ],
    "answer": "Q = 3 C"

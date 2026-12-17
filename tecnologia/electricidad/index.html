@@ -322,16 +322,25 @@
     if (!shown) panel.appendChild(el('p', 'empty', tr.noEx));
   }
 
+  // Text with optional **bold** parts. Built as DOM nodes (never innerHTML).
+  function rich(text){
+    var frag = document.createDocumentFragment();
+    String(text).split(/\*\*(.+?)\*\*/).forEach(function(part, i){
+      if (part) frag.appendChild(i % 2 ? el('strong', null, part) : document.createTextNode(part));
+    });
+    return frag;
+  }
+
   function theoryBlock(t){
     var box = el('div', 'theory');
     box.appendChild(el('h4', null, t.title));
-    (t.text || []).forEach(function(p){ box.appendChild(el('p', 'theory-text', p)); });
+    (t.text || []).forEach(function(p){ var n = el('p', 'theory-text'); n.appendChild(rich(p)); box.appendChild(n); });
     if (t.formulas && t.formulas.length){
       var ul = el('ul');
-      t.formulas.forEach(function(f){ ul.appendChild(el('li', null, f)); });
+      t.formulas.forEach(function(f){ var li = el('li'); li.appendChild(rich(f)); ul.appendChild(li); });
       box.appendChild(ul);
     }
-    if (t.note) box.appendChild(el('p', 'theory-text', t.note));
+    if (t.note){ var note = el('p', 'theory-text'); note.appendChild(rich(t.note)); box.appendChild(note); }
     return box;
   }
 

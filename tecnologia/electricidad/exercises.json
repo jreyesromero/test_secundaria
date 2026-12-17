@@ -11,24 +11,24 @@
   "ws1": {
    "title": "Theory before you start: voltage, charge and energy",
    "text": [
-    "Voltage (V) is the energy a generator gives to each unit of charge: V = E / Q (textbook, p. 113). Charge is measured in coulombs (C) and energy in joules (J), so 1 V = 1 J / 1 C.",
+    "Voltage (V) is the energy a generator gives to each unit of charge: V = E / Q. Charge is measured in coulombs (C) and energy in joules (J), so 1 V = 1 J / 1 C.",
     "All three formulas come from that same definition. To choose one, write down the quantity you need and use the formula that isolates it. Then check the units: J ÷ C = V."
    ],
    "formulas": [
-    "V = E / Q  →  energy and charge known, find the voltage",
-    "E = V × Q  →  voltage and charge known, find the energy",
-    "Q = E / V  →  energy and voltage known, find the charge"
+    "**V = E / Q**  →  energy and charge known, find the voltage",
+    "**E = V × Q**  →  voltage and charge known, find the energy",
+    "**Q = E / V**  →  energy and voltage known, find the charge"
    ]
   },
   "ws1b": {
    "title": "Theory before you start: current",
    "text": [
-    "Current (I) is the charge that passes through a conductor each second. It is measured in amperes (A): 1 A = 1 C / 1 s (textbook, p. 114)."
+    "Current (I) is the charge that passes through a conductor each second. It is measured in amperes (A): 1 A = 1 C / 1 s."
    ],
    "formulas": [
-    "I = Q / t  →  charge and time known, find the current",
-    "Q = I × t  →  current and time known, find the charge",
-    "t = Q / I  →  charge and current known, find the time"
+    "**I = Q / t**  →  charge and time known, find the current",
+    "**Q = I × t**  →  current and time known, find the charge",
+    "**t = Q / I**  →  charge and current known, find the time"
    ]
   },
   "ws1c": {
@@ -37,9 +37,9 @@
     "Ohm's law links voltage (V), current (I) and resistance (R): the voltage pushes the current through the resistance. Resistance is measured in ohms (Ω)."
    ],
    "formulas": [
-    "V = I × R  →  current and resistance known, find the voltage",
-    "I = V / R  →  voltage and resistance known, find the current",
-    "R = V / I  →  voltage and current known, find the resistance"
+    "**V = I × R**  →  current and resistance known, find the voltage",
+    "**I = V / R**  →  voltage and resistance known, find the current",
+    "**R = V / I**  →  voltage and current known, find the resistance"
    ]
   }
  },
@@ -525,4 +525,3 @@
    "answer": "Series loop: battery, N.O. button, buzzer"
   }
  ]
-}

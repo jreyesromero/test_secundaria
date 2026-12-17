@@ -11,24 +11,24 @@
   "ws1": {
    "title": "Teoría antes de empezar: voltaje, carga y energía",
    "text": [
-    "El voltaje (V) es la energía que un generador da a cada unidad de carga: V = E / Q (libro, p. 113). La carga se mide en culombios (C) y la energía en julios (J), así que 1 V = 1 J / 1 C.",
+    "El voltaje (V) es la energía que un generador da a cada unidad de carga: V = E / Q. La carga se mide en culombios (C) y la energía en julios (J), así que 1 V = 1 J / 1 C.",
     "Las tres fórmulas salen de esa misma definición. Para elegir una, escribe qué magnitud necesitas y usa la fórmula que la deja sola. Después comprueba las unidades: J ÷ C = V."
    ],
    "formulas": [
-    "V = E / Q  →  conoces energía y carga, buscas el voltaje",
-    "E = V × Q  →  conoces voltaje y carga, buscas la energía",
-    "Q = E / V  →  conoces energía y voltaje, buscas la carga"
+    "**V = E / Q**  →  conoces energía y carga, buscas el voltaje",
+    "**E = V × Q**  →  conoces voltaje y carga, buscas la energía",
+    "**Q = E / V**  →  conoces energía y voltaje, buscas la carga"
    ]
   },
   "ws1b": {
    "title": "Teoría antes de empezar: intensidad",
    "text": [
-    "La intensidad (I) es la carga que pasa por un conductor cada segundo. Se mide en amperios (A): 1 A = 1 C / 1 s (libro, p. 114)."
+    "La intensidad (I) es la carga que pasa por un conductor cada segundo. Se mide en amperios (A): 1 A = 1 C / 1 s."
    ],
    "formulas": [
-    "I = Q / t  →  conoces carga y tiempo, buscas la intensidad",
-    "Q = I × t  →  conoces intensidad y tiempo, buscas la carga",
-    "t = Q / I  →  conoces carga e intensidad, buscas el tiempo"
+    "**I = Q / t**  →  conoces carga y tiempo, buscas la intensidad",
+    "**Q = I × t**  →  conoces intensidad y tiempo, buscas la carga",
+    "**t = Q / I**  →  conoces carga e intensidad, buscas el tiempo"
    ]
   },
   "ws1c": {
@@ -37,9 +37,9 @@
     "La ley de Ohm relaciona voltaje (V), intensidad (I) y resistencia (R): el voltaje empuja la corriente a través de la resistencia. La resistencia se mide en ohmios (Ω)."
    ],
    "formulas": [
-    "V = I × R  →  conoces intensidad y resistencia, buscas el voltaje",
-    "I = V / R  →  conoces voltaje y resistencia, buscas la intensidad",
-    "R = V / I  →  conoces voltaje e intensidad, buscas la resistencia"
+    "**V = I × R**  →  conoces intensidad y resistencia, buscas el voltaje",
+    "**I = V / R**  →  conoces voltaje y resistencia, buscas la intensidad",
+    "**R = V / I**  →  conoces voltaje e intensidad, buscas la resistencia"
    ]
   }
  },
@@ -525,4 +525,3 @@
    "answer": "Bucle en serie: pila, pulsador N.A., zumbador"
   }
  ]
-}

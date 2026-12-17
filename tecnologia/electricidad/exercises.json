@@ -1,6 +1,8 @@
 {
  "groups": {
-  "ws1": "Worksheet 1 · Voltage, charge & current",
+  "ws1": "Worksheet 1 · Voltage",
+  "ws1b": "Worksheet 1 · Current",
+  "ws1c": "Worksheet 1 · Ohm",
   "ws2": "Worksheet 2 · Ohm & series circuits",
   "ws3": "Worksheet 3 · Parallel circuits",
   "tb": "Textbook · Unit 5"
@@ -16,8 +18,29 @@
     "V = E / Q  →  energy and charge known, find the voltage",
     "E = V × Q  →  voltage and charge known, find the energy",
     "Q = E / V  →  energy and voltage known, find the charge"
+   ]
+  },
+  "ws1b": {
+   "title": "Theory before you start: current",
+   "text": [
+    "Current (I) is the charge that passes through a conductor each second. It is measured in amperes (A): 1 A = 1 C / 1 s (textbook, p. 114)."
    ],
-   "note": "Current is the charge that passes per second: I = Q / t, so Q = I × t (textbook, p. 114). Use it for the Current exercises."
+   "formulas": [
+    "I = Q / t  →  charge and time known, find the current",
+    "Q = I × t  →  current and time known, find the charge",
+    "t = Q / I  →  charge and current known, find the time"
+   ]
+  },
+  "ws1c": {
+   "title": "Theory before you start: Ohm's law",
+   "text": [
+    "Ohm's law links voltage (V), current (I) and resistance (R): the voltage pushes the current through the resistance. Resistance is measured in ohms (Ω)."
+   ],
+   "formulas": [
+    "V = I × R  →  current and resistance known, find the voltage",
+    "I = V / R  →  voltage and resistance known, find the current",
+    "R = V / I  →  voltage and current known, find the resistance"
+   ]
   }
  },
  "exercises": [
@@ -57,7 +80,7 @@
   },
   {
    "id": "a4",
-   "group": "ws1",
+   "group": "ws1b",
    "label": "Current 1",
    "q": "A charge of 10 C passes through a conductor in 2 s. What is the current?",
    "steps": [
@@ -68,7 +91,7 @@
   },
   {
    "id": "a5",
-   "group": "ws1",
+   "group": "ws1b",
    "label": "Current 2",
    "q": "A current of 5 A flows through a wire for 4 s. How much charge passes?",
    "steps": [
@@ -79,7 +102,7 @@
   },
   {
    "id": "a6",
-   "group": "ws1",
+   "group": "ws1b",
    "label": "Current 3",
    "q": "15 C flows through a conductor and the current is 3 A. How long does the charge take to flow?",
    "steps": [
@@ -90,7 +113,7 @@
   },
   {
    "id": "a7",
-   "group": "ws1",
+   "group": "ws1b",
    "label": "Current 4",
    "q": "A current of 8 A flows for 6 s. How much charge passes?",
    "steps": [
@@ -101,7 +124,7 @@
   },
   {
    "id": "a8",
-   "group": "ws1",
+   "group": "ws1b",
    "label": "Current 5",
    "q": "A charge of 24 C flows through a conductor in 4 s. What is the current?",
    "steps": [
@@ -112,7 +135,7 @@
   },
   {
    "id": "a9",
-   "group": "ws1",
+   "group": "ws1b",
    "label": "Current 6",
    "q": "A charge of 40 C flows through a wire with a current of 10 A. How long does it take?",
    "steps": [
@@ -123,7 +146,7 @@
   },
   {
    "id": "a10",
-   "group": "ws1",
+   "group": "ws1c",
    "label": "Ohm 1",
    "q": "A circuit has a resistance of 8 Ω and a current of 2 A. What is the voltage?",
    "steps": [
@@ -134,7 +157,7 @@
   },
   {
    "id": "a11",
-   "group": "ws1",
+   "group": "ws1c",
    "label": "Ohm 2",
    "q": "The voltage across a circuit is 24 V and the resistance is 12 Ω. What is the current?",
    "steps": [
@@ -145,7 +168,7 @@
   },
   {
    "id": "a12",
-   "group": "ws1",
+   "group": "ws1c",
    "label": "Ohm 3",
    "q": "A circuit experiences a current of 5 A when a voltage of 40 V is applied. What is the resistance?",
    "steps": [

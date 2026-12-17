@@ -1,6 +1,8 @@
 {
  "groups": {
-  "ws1": "Hoja 1 · Voltaje, carga e intensidad",
+  "ws1": "Hoja 1 · Voltaje",
+  "ws1b": "Hoja 1 · Intensidad",
+  "ws1c": "Hoja 1 · Ohm",
   "ws2": "Hoja 2 · Ohm y circuitos en serie",
   "ws3": "Hoja 3 · Circuitos en paralelo",
   "tb": "Libro de texto · Unidad 5"
@@ -16,8 +18,29 @@
     "V = E / Q  →  conoces energía y carga, buscas el voltaje",
     "E = V × Q  →  conoces voltaje y carga, buscas la energía",
     "Q = E / V  →  conoces energía y voltaje, buscas la carga"
+   ]
+  },
+  "ws1b": {
+   "title": "Teoría antes de empezar: intensidad",
+   "text": [
+    "La intensidad (I) es la carga que pasa por un conductor cada segundo. Se mide en amperios (A): 1 A = 1 C / 1 s (libro, p. 114)."
    ],
-   "note": "La intensidad es la carga que pasa por segundo: I = Q / t, así que Q = I × t (libro, p. 114). Úsala en los ejercicios de intensidad."
+   "formulas": [
+    "I = Q / t  →  conoces carga y tiempo, buscas la intensidad",
+    "Q = I × t  →  conoces intensidad y tiempo, buscas la carga",
+    "t = Q / I  →  conoces carga e intensidad, buscas el tiempo"
+   ]
+  },
+  "ws1c": {
+   "title": "Teoría antes de empezar: ley de Ohm",
+   "text": [
+    "La ley de Ohm relaciona voltaje (V), intensidad (I) y resistencia (R): el voltaje empuja la corriente a través de la resistencia. La resistencia se mide en ohmios (Ω)."
+   ],
+   "formulas": [
+    "V = I × R  →  conoces intensidad y resistencia, buscas el voltaje",
+    "I = V / R  →  conoces voltaje y resistencia, buscas la intensidad",
+    "R = V / I  →  conoces voltaje e intensidad, buscas la resistencia"
+   ]
   }
  },
  "exercises": [
@@ -57,7 +80,7 @@
   },
   {
    "id": "a4",
-   "group": "ws1",
+   "group": "ws1b",
    "label": "Intensidad 1",
    "q": "Una carga de 10 C pasa por un conductor en 2 s. ¿Cuál es la intensidad?",
    "steps": [
@@ -68,7 +91,7 @@
   },
   {
    "id": "a5",
-   "group": "ws1",
+   "group": "ws1b",
    "label": "Intensidad 2",
    "q": "Una intensidad de 5 A circula por un cable durante 4 s. ¿Cuánta carga pasa?",
    "steps": [
@@ -79,7 +102,7 @@
   },
   {
    "id": "a6",
-   "group": "ws1",
+   "group": "ws1b",
    "label": "Intensidad 3",
    "q": "Por un conductor pasan 15 C y la intensidad es de 3 A. ¿Cuánto tarda la carga en pasar?",
    "steps": [
@@ -90,7 +113,7 @@
   },
   {
    "id": "a7",
-   "group": "ws1",
+   "group": "ws1b",
    "label": "Intensidad 4",
    "q": "Una intensidad de 8 A circula durante 6 s. ¿Cuánta carga pasa?",
    "steps": [
@@ -101,7 +124,7 @@
   },
   {
    "id": "a8",
-   "group": "ws1",
+   "group": "ws1b",
    "label": "Intensidad 5",
    "q": "Una carga de 24 C pasa por un conductor en 4 s. ¿Cuál es la intensidad?",
    "steps": [
@@ -112,7 +135,7 @@
   },
   {
    "id": "a9",
-   "group": "ws1",
+   "group": "ws1b",
    "label": "Intensidad 6",
    "q": "Una carga de 40 C pasa por un cable con una intensidad de 10 A. ¿Cuánto tarda?",
    "steps": [
@@ -123,7 +146,7 @@
   },
   {
    "id": "a10",
-   "group": "ws1",
+   "group": "ws1c",
    "label": "Ohm 1",
    "q": "Un circuito tiene una resistencia de 8 Ω y una intensidad de 2 A. ¿Cuál es la tensión?",
    "steps": [
@@ -134,7 +157,7 @@
   },
   {
    "id": "a11",
-   "group": "ws1",
+   "group": "ws1c",
    "label": "Ohm 2",
    "q": "La tensión en un circuito es de 24 V y la resistencia es de 12 Ω. ¿Cuál es la intensidad?",
    "steps": [
@@ -145,7 +168,7 @@
   },
   {
    "id": "a12",
-   "group": "ws1",
+   "group": "ws1c",
    "label": "Ohm 3",
    "q": "Un circuito tiene una intensidad de 5 A cuando se aplica una tensión de 40 V. ¿Cuál es la resistencia?",
    "steps": [

@@ -3,7 +3,7 @@
   "ws1": "Hoja 1 · Voltaje",
   "ws1b": "Hoja 1 · Intensidad",
   "ws1c": "Hoja 1 · Ohm",
-  "ws2": "Hoja 2 · Ohm y circuitos en serie",
+  "ws2": "Hoja 2 · Circuitos en serie",
   "ws3": "Hoja 3 · Circuitos en paralelo",
   "tb": "Libro de texto · Unidad 5"
  },
@@ -40,6 +40,17 @@
     "**V = I × R**  →  conoces intensidad y resistencia, buscas el voltaje",
     "**I = V / R**  →  conoces voltaje y resistencia, buscas la intensidad",
     "**R = V / I**  →  conoces voltaje e intensidad, buscas la resistencia"
+   ]
+  },
+  "ws2": {
+   "title": "Teoría antes de empezar: circuitos en serie",
+   "text": [
+    "En serie solo hay un camino, así que la intensidad es la misma en todo el circuito. La tensión de la pila se reparte entre las resistencias."
+   ],
+   "formulas": [
+    "**Rt = R1 + R2 + …**  →  la resistencia total es la suma de todas",
+    "**I = I1 = I2 = …**  →  la intensidad es la misma en todas partes",
+    "**V_pila = V1 + V2 + …**  →  la tensión se reparte; cada parte es V = I × R"
    ]
   }
  },
@@ -179,8 +190,8 @@
   },
   {
    "id": "b1",
-   "group": "ws2",
-   "label": "Problema 4",
+   "group": "ws1c",
+   "label": "Ohm 4",
    "q": "Un circuito tiene R = 10 Ω y V = 50 V. Calcula la intensidad. Después, calcula la tensión si la resistencia baja a 5 Ω pero la intensidad se mantiene.",
    "steps": [
     "Parte 1: I = V / R = 50 V / 10 Ω = 5 A.",
@@ -191,8 +202,8 @@
   },
   {
    "id": "b2",
-   "group": "ws2",
-   "label": "Problema 5",
+   "group": "ws1c",
+   "label": "Ohm 5",
    "q": "Un electrodoméstico funciona a 120 V y consume 3 A. ¿Cuál es su resistencia? Si la resistencia sube a 60 Ω, ¿cuál es la nueva intensidad?",
    "steps": [
     "Parte 1: R = V / I = 120 V / 3 A = 40 Ω.",
@@ -525,3 +536,4 @@
    "answer": "Bucle en serie: pila, pulsador N.A., zumbador"
   }
  ]
+}

@@ -3,7 +3,7 @@
   "ws1": "Worksheet 1 · Voltage",
   "ws1b": "Worksheet 1 · Current",
   "ws1c": "Worksheet 1 · Ohm",
-  "ws2": "Worksheet 2 · Ohm & series circuits",
+  "ws2": "Worksheet 2 · Series circuits",
   "ws3": "Worksheet 3 · Parallel circuits",
   "tb": "Textbook · Unit 5"
  },
@@ -40,6 +40,17 @@
     "**V = I × R**  →  current and resistance known, find the voltage",
     "**I = V / R**  →  voltage and resistance known, find the current",
     "**R = V / I**  →  voltage and current known, find the resistance"
+   ]
+  },
+  "ws2": {
+   "title": "Theory before you start: series circuits",
+   "text": [
+    "In series there is only one path, so the current is the same everywhere. The battery voltage is shared among the resistors."
+   ],
+   "formulas": [
+    "**Rt = R1 + R2 + …**  →  the total resistance is the sum of all of them",
+    "**I = I1 = I2 = …**  →  the current is the same everywhere",
+    "**V_battery = V1 + V2 + …**  →  the voltage is shared; each part is V = I × R"
    ]
   }
  },
@@ -179,8 +190,8 @@
   },
   {
    "id": "b1",
-   "group": "ws2",
-   "label": "Problem 4",
+   "group": "ws1c",
+   "label": "Ohm 4",
    "q": "A circuit has R = 10 Ω and V = 50 V. Find the current. Then calculate the voltage if the resistance drops to 5 Ω but the current stays the same.",
    "steps": [
     "Part 1: I = V / R = 50 V / 10 Ω = 5 A.",
@@ -191,8 +202,8 @@
   },
   {
    "id": "b2",
-   "group": "ws2",
-   "label": "Problem 5",
+   "group": "ws1c",
+   "label": "Ohm 5",
    "q": "A household appliance runs on 120 V and draws 3 A. What is its resistance? If the resistance rises to 60 Ω, what is the new current?",
    "steps": [
     "Part 1: R = V / I = 120 V / 3 A = 40 Ω.",
@@ -525,3 +536,4 @@
    "answer": "Series loop: battery, N.O. button, buzzer"
   }
  ]
+}
